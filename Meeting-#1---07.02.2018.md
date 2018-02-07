@@ -4,7 +4,7 @@ We have met in CMPE lounge at 18.00. Every team member attended the meeting 🎉
 ## Agenda items
 * Get to know each other! 🙋 
 * Decide where should we discuss homeworks and project related stuff (Whatsapp is just too informal)
-* Find a beautiful team name (all rockin' teams have cool names right, for example: __Toon Squad__ from [Space Jam](http://www.imdb.com/title/tt0117705/)
+* Find a beautiful team name (all rockin' teams have cool names right, for example: __Toon Squad__ from [Space Jam](http://www.imdb.com/title/tt0117705/))
 * Make a first commit together to README.md :rocket:
 * Decide when should we meet
 * Decide who should lead the meetings. (Like, who should keep the agenda items, lead the actual meeting, write meeting report)
