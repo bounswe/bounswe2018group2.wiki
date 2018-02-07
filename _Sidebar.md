@@ -10,5 +10,5 @@
 * [Fatih Mehmet Kiriş](http://example.com)
 * [Selamettin Dirik](http://example.com)
 
-## Meeting Notes 📖 
+## CMPE 352 Meeting Notes 📖 
 * [Meeting #1](https://github.com/bounswe/bounswe2018group2/wiki/Meeting-%231---07.02.2018) - 7 Feb 2018, 17.00 - 18.00
