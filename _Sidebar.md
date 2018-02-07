@@ -7,8 +7,8 @@
 * [Huriye Özdemir](http://example.com)
 * [Harun Eren](http://example.com)
 * [Şükrü Can Gültop](http://example.com)
-* [Fatih Mehmet Kiriş](http://example.com)
+* [Fatih Mehmet Kiriş](https://github.com/bounswe/bounswe2018group2/wiki/Fatih-Mehmet-Kiri%C5%9F)
 * [Selamettin Dirik](http://example.com)
 
-## CMPE 352 Meeting Notes 📖 
-* [Meeting #1](https://github.com/bounswe/bounswe2018group2/wiki/Meeting-%231---07.02.2018) - 7 Feb 2018, 17.00 - 18.00
+## Meeting Notes for 352 📖 
+* [Meeting #1 (07.02.2018)](https://github.com/bounswe/bounswe2018group2/wiki/Meeting-%231---07.02.2018)
