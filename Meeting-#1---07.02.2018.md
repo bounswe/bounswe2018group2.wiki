@@ -18,7 +18,7 @@ We have met in CMPE lounge at 18.00. Every team member attended the meeting 🎉
 * We have decided to meet on every wednesday at 18.00
 
 ## Meeting notes
-* Everybody presented himself to the team and talked about their background (like where did they come, which courses they take...)
+* Everybody presented themselves to the team and talked about their background (like where did they come, which courses they take...)
 * We have talked about where should we discuss project related things and decided to go with [bounswe organization's team discussion board](https://github.com/orgs/bounswe/teams/bounswe2018group2) because it is publicly accesible and have a nice interface.
 * We brainstormed on how should we name our team. Due to her background [huriozdmr](http://github.com/huriozdmr) suggested the name "Alesta" which means "the vigilant" in marine terms and the team loved it! ⚓️ 
 * We have made our first ever commit to README! 🎉
