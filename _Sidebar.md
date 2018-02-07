@@ -5,7 +5,7 @@
 * [Bartu İnce](http://example.com)
 * [Zeki Tel](http://example.com)
 * [Huriye Özdemir](http://example.com)
-* [Harun Eren](http://example.com)
+* [Harun Eren](https://github.com/bounswe/bounswe2018group2/wiki/haruneren)
 * [Şükrü Can Gültop](http://example.com)
 * [Fatih Mehmet Kiriş](https://github.com/bounswe/bounswe2018group2/wiki/Fatih-Mehmet-Kiri%C5%9F)
 * [Selamettin Dirik](http://example.com)
