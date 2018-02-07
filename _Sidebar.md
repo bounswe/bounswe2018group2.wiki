@@ -2,7 +2,7 @@
 * [Nilsu Pamuk (Communicator)](http://example.com)
 * [Ali Torğutalp](http://github.com/bounswe/bounswe2018group2/wiki/aliturgutalp)
 * [Ergün Erdoğmuş](http://example.com)
-* [Bartu İnce](http://example.com)
+* [Bartu İnce](https://github.com/bounswe/bounswe2018group2/wiki/Bartu-%C4%B0nce)
 * [Zeki Tel](http://example.com)
 * [Huriye Özdemir](http://example.com)
 * [Harun Eren](https://github.com/bounswe/bounswe2018group2/wiki/haruneren)
