@@ -14,7 +14,7 @@ We have met in CMPE lounge at 18.00. Every team member attended the meeting 🎉
 * We have chosen the team name __Alesta__ ⚓️
 * We will discuss project related things in [bounswe organization's team discussion board](https://github.com/orgs/bounswe/teams/bounswe2018group2)
 * We have updated README.
-* We have decided that a different person will lead the every meeting. [aliturgutalp](http://github.com/aliturgutalp) will lead the next meeting. He will open a discussion entry in the discussion board and we will suggest agenda items under that.
+* We have decided that a different person will lead every meeting. [aliturgutalp](http://github.com/aliturgutalp) will lead the next meeting. He will open a discussion entry in the discussion board and we will suggest agenda items under that.
 * We have decided to meet on every wednesday at 18.00
 
 ## Meeting notes
