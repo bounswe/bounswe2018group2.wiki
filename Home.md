@@ -3,7 +3,7 @@ Welcome to the bounswe2018group2 wiki!
 ## Our team members:
 * [Nilsu Pamuk(Communicator)]()
 * [Ali Torğutalp](https://github.com/bounswe/bounswe2018group2/wiki/aliturgutalp)
-* [Ergün Erdoğmuş]()
+* [Ergün Erdoğmuş](https://github.com/bounswe/bounswe2018group2/wiki/Ergün-Erdoğmuş)
 * [Bartu İnce](https://github.com/bounswe/bounswe2018group2/wiki/Bartu-%C4%B0nce)
 * [Zeki Tel](https://github.com/bounswe/bounswe2018group2/wiki/Zeki-TEL)
 * [Huriye Özdemir](https://github.com/bounswe/bounswe2018group2/wiki/huriozdmr)
