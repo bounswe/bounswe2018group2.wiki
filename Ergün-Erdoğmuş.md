@@ -1,4 +1,4 @@
-Heyy! I'm Ergun, from Istanbul! I've been studying Computer Engineering at [Bogazici University](http://www.boun.edu.tr/) and currently a software developer at [Zeplin](https://zeplin.io/)
+Heyy! I'm Ergun, from Istanbul! I've been studying Computer Engineering at [Bogazici University](http://www.boun.edu.tr/) and currently I'm a software developer at [Zeplin](https://zeplin.io/).
 ### Miscellaneous
 In addition to those boring stuff I have talked above,
 
