@@ -1,7 +1,4 @@
-## About me
-
-Heyy! I'm Ergun, from Istanbul! I've been studying Computer Engineering at [Bogazici University](http://www.boun.edu.tr/) and currently a member of [Compec](http://compec.boun.edu.tr/) (Bogazici University IT Club) where I directed the research and development subcommittee.
-
+Heyy! I'm Ergun, from Istanbul! I've been studying Computer Engineering at [Bogazici University](http://www.boun.edu.tr/) and currently a software developer a [Zeplin](https://zeplin.io/)
 ### Miscellaneous
 In addition to those boring stuff I have talked above,
 
