@@ -4,7 +4,7 @@
 * [Ergün Erdoğmuş](https://github.com/bounswe/bounswe2018group2/wiki/Erg%C3%BCn-Erdo%C4%9Fmu%C5%9F)
 * [Bartu İnce](https://github.com/bounswe/bounswe2018group2/wiki/Bartu-%C4%B0nce)
 * [Zeki Tel](https://github.com/bounswe/bounswe2018group2/wiki/Zeki-TEL)
-* [Huriye Özdemir](http://example.com)
+* [Huriye Özdemir](https://github.com/bounswe/bounswe2018group2/wiki/huriozdmr)
 * [Harun Eren](https://github.com/bounswe/bounswe2018group2/wiki/haruneren)
 * [Şükrü Can Gültop](http://example.com)
 * [Fatih Mehmet Kiriş](https://github.com/bounswe/bounswe2018group2/wiki/Fatih-Mehmet-Kiri%C5%9F)
