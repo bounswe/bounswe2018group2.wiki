@@ -10,5 +10,5 @@
 * [Fatih Mehmet Kiriş](https://github.com/bounswe/bounswe2018group2/wiki/Fatih-Mehmet-Kiri%C5%9F)
 * [Selamettin Dirik](http://example.com)
 
-## Meeting Notes for 352 📖 
+## Meeting Notes (352) 📖 
 * [Meeting #1 (07.02.2018)](https://github.com/bounswe/bounswe2018group2/wiki/Meeting-%231---07.02.2018)
