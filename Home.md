@@ -1,7 +1,6 @@
 Welcome to the bounswe2018group2 wiki!
 
-### Our team members:
-_______
+## Our team members:
 * [Nilsu Pamuk(Communicator)]()
 * [Ali Torğutalp](https://github.com/bounswe/bounswe2018group2/wiki/aliturgutalp)
 * [Ergün Erdoğmuş]()
