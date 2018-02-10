@@ -4,6 +4,6 @@
 
 # Contact Information
 
-* E-mail : zeki.tel34 [at] gmail [dot] com / zeki.tel [at] boun [dot] edu [dot] tr
+* E-mail : zeki.tel34@gmail.com / zeki.tel @boun.edu.tr
 * [Linkedin](https://www.linkedin.com/in/zeki-tel-bb4325b7/)
 * [Facebook](https://www.facebook.com/sfsdfasf)
