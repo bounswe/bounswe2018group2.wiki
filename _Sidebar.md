@@ -3,7 +3,7 @@
 * [Ali Torğutalp](http://github.com/bounswe/bounswe2018group2/wiki/aliturgutalp)
 * [Ergün Erdoğmuş](http://example.com)
 * [Bartu İnce](https://github.com/bounswe/bounswe2018group2/wiki/Bartu-%C4%B0nce)
-* [Zeki Tel](http://example.com)
+* [Zeki Tel](https://github.com/bounswe/bounswe2018group2/wiki/Zeki-TEL)
 * [Huriye Özdemir](http://example.com)
 * [Harun Eren](https://github.com/bounswe/bounswe2018group2/wiki/haruneren)
 * [Şükrü Can Gültop](http://example.com)
