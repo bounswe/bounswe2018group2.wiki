@@ -50,4 +50,4 @@ Cons:
 
 * This repository includes implementation of all well-known algorithms. To understand the concept of Java programming, It can be useful. This repo has proper documentation, visual materials and simulations to learn these algorithms. Also, the algorithms are analized according to their complexity and so on.
 * This repository has multiple useful links that is associated with corresponding source code. This helps the user to utilize.
-* Finally, I think that this repo makes the computer engineering students life very easy, especially algorithm-based courses.
+* Finally, I think that this repo makes the computer engineering students' life very easy, especially algorithm-based courses.
