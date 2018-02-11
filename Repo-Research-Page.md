@@ -45,3 +45,9 @@ Pros:
 Cons:
 
 * You need to have more than a intermediate level python coding ability and knowledge about various coding abilities. This repo does not teach you subjects. You need to have an understanding of what you are looking for.
+
+### [The Algorithms/Java](https://github.com/TheAlgorithms/Java)
+
+* This repository includes implementation of all well-known algorithms. To understand the concept of Java programming, It can be useful. This repo has proper documentation, visual materials and simulations to learn these algorithms. Also, the algorithms are analized according to their complexity and so on.
+* This repository has multiple useful links that is associated with corresponding source code. This helps the user to utilize.
+* Finally, I think that this repo makes the computer engineering students life very easy, especially algorithm-based courses.
