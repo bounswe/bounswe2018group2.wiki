@@ -18,3 +18,14 @@ Some of the things I loved in this repository are:
 * The best part: their wiki page is great for contributors. Firstly, contributors learn how this project is managed, then they learn how to contribute. Also, their "Code Organization" section is crystal clear.
 
 So, after being a Microsoft hater because of [forced restarts](https://twitter.com/erdogmusergun/status/797827652669337600); with this project and repository, I have started to become a lover. ❤️ 
+
+
+### [Microsoft/MixedRealityToolkit Unity](https://github.com/Microsoft/MixedRealityToolkit-Unity)
+
+Great documentation:
+* Multiple helpful links on how to get started with the tools, including tutorials.
+* Possible to help with development as well, has its own forums, so people can actively engage in conversations.
+
+Issues are separated into groups based on what part of the project that relate to them.
+
+The wiki is really just an extended manual for the tool.
