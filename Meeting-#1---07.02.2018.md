@@ -1,5 +1,5 @@
 # Meeting Overview
-We have met in CMPE lounge at 18.00. Every team member attended the meeting 🎉 
+We have met in CMPE lounge at 17.00. Every team member attended the meeting 🎉 
 
 ## Agenda items
 * Get to know each other! 🙋 
