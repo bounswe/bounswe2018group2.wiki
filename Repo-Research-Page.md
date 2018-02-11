@@ -27,3 +27,21 @@ Great documentation:
 Issues are separated into groups based on what part of the project that relate to them.
 
 The wiki is really just an extended manual for the tool.
+
+
+### [Apollo 11 Source Code](https://github.com/chrislgarry/Apollo-11/)
+
+Original Apollo 11 Guidance Computer (AGC) source code for the command and lunar modules. This is the thousands lines of code that took America to space. But more than that these lines of code became maybe the most exciting event that shape the computer science and literraly made them shoot for the stars. It may not have the great artsy code that we love like an art, but I would be very sorry if I hadn't mentioned that. 
+
+### [Awesome Python](https://github.com/vinta/awesome-python)
+
+This repository has a great toolkit for learning python on a better level. It provides really good ideas for you to know the capabilities and the limits of python. I find it very useful.
+
+Pros:
+
+* Great documentation: It has a really great documentation that you can understand every topic and what they mean
+* Really live issue page.
+
+Cons:
+
+* You need to have more than a intermediate level python coding ability and knowledge about various coding abilities. This repo does not teach you subjects. You need to have an understanding of what you are looking for.
