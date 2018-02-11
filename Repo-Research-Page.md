@@ -56,4 +56,4 @@ Cons:
 ### [Web Developer Roadmap - 2018](https://github.com/kamranahmedse/developer-roadmap)
 
 This awesome repository illustrated guide to becoming a web developer. Additional resources/links have been added for this article. 
-![](https://pasteboard.co/H7cwIwK.jpg)
+![](https://cdn.pbrd.co/images/H7cwIwK.jpg)
