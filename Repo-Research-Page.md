@@ -1,8 +1,6 @@
 This page includes our favorite repositories 😎 
 
  ### [Microsoft/vscode](https://github.com/Microsoft/vscode) (I know, Microsoft sounds a bit...)
-*[Ergün Erdoğmuş](https://github.com/ergun1017)*
-
 First of all, Visual Studio Code is a great development tool. Their description is this:
 > Visual Studio Code combines the simplicity of a source code editor with powerful developer tooling, like IntelliSense code completion and debugging.
 
