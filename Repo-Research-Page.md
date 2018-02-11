@@ -56,4 +56,17 @@ Cons:
 ### [Web Developer Roadmap - 2018](https://github.com/kamranahmedse/developer-roadmap)
 
 This awesome repository illustrated guide to becoming a web developer. Additional resources/links have been added for this article. 
-![](https://cdn.pbrd.co/images/H7cwIwK.jpg)
+![](https://pasteboard.co/H7cwIwK.jpg)
+
+### [JavaScript Standard Style](https://github.com/standard/standard)
+
+##### What I like:
+* README for different languages.
+* There is almost any information needed in README.
+* When you read the whole README you almost understand whole consept of the program and there is also a frequently asked questions part.
+##### What could be better:
+* The readme file is too long to read in one sitting. 
+* There are very few labels in the issues part. I could not find the informaitions I wanted. I was poorly classified.
+
+### [Hello-World](https://github.com/leachim6/hello-world)
+  This is just hello world in tons of programming languages. I just liked the idea. I learned lots of new languages from here. 
