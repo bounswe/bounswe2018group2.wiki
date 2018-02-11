@@ -1,5 +1,5 @@
 ## Team Alesta ⚓️ 
-* [Nilsu Pamuk (Communicator)](http://example.com)
+* [Nilsu Pamuk (Communicator)](https://github.com/bounswe/bounswe2018group2/wiki/nilsupamuk)
 * [Ali Torğutalp](http://github.com/bounswe/bounswe2018group2/wiki/aliturgutalp)
 * [Ergün Erdoğmuş](https://github.com/bounswe/bounswe2018group2/wiki/Erg%C3%BCn-Erdo%C4%9Fmu%C5%9F)
 * [Bartu İnce](https://github.com/bounswe/bounswe2018group2/wiki/Bartu-%C4%B0nce)
