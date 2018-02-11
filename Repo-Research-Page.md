@@ -17,4 +17,4 @@ Some of the things I loved in this repository are:
 * They have a very systematical [way of handling issues](https://github.com/Microsoft/vscode/wiki/Issue-Tracking).
 * The best part: their wiki page is great for contributors. Firstly, contributors learn how this project is managed, then they learn how to contribute. Also, their "Code Organization" section is crystal clear.
 
-So, after being a Microsoft hater because of [forced restarts (https://twitter.com/erdogmusergun/status/797827652669337600); with this project and repository, I have started to become a lover. ❤️ 
+So, after being a Microsoft hater because of [forced restarts](https://twitter.com/erdogmusergun/status/797827652669337600); with this project and repository, I have started to become a lover. ❤️ 
