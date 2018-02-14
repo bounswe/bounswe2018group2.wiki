@@ -6,6 +6,7 @@
 * [HW #1](https://github.com/bounswe/bounswe2018group2/wiki/Repo-Research-Page) - Research Cool Github Repos
 
 ## Project
+* [Project Requirements](https://github.com/bounswe/bounswe2018group2/wiki/Project-Requirements) 
 
 ## Team Alesta ⚓️ 
 * [Ali Torğutalp](https://github.com/bounswe/bounswe2018group2/wiki/aliturgutalp)
