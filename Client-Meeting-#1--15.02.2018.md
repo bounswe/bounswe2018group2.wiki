@@ -10,7 +10,7 @@
 * Computer Engineering Building A4 @4.00 PM
 
 
-## Prepared questions for customer
+## Prepared questions for the customer
 1) Can the project be customized down to one job area?
 2) Is there a strict format for the users who are not signed up?
 3) How should we handle the tags? e.g. predefined or not
@@ -25,7 +25,7 @@ p.s. Answers of the questions asked by other groups are also noted.
 * Possible example jobs that can be found in this project are: building a origami set, a translation, a programming project...
 
 2) User Regulations
-* 3 user types: Admin, Client, Freelancer
+* Three user types: Admin, Client, Freelancer
 * User sould be able to select if the topic is private or public.
 * A user can have more than one user types, hence he/she should be able to switch between different types.
 * A user should be able to enter with 1 e-mail adress even if he/she has diferent user types.
@@ -47,10 +47,10 @@ p.s. Answers of the questions asked by other groups are also noted.
        * e.g. if the job gets 10+ flags, delete it
     2) Displeased customer/freelancer
        * The complaint mechanism should include a built in complaint list, some possible list items are:
-         - The client did not pay my fee.
-         - I am not satisfied with the finished product.
-         - The client has changed the project description after the agreement.
-         - Other 
+           - The client did not pay my fee.
+           - I am not satisfied with the finished product.
+           - The client has changed the project description after the agreement.
+           - Other 
     3) Punishment mechanism: to be determined
 
 5) Bidding    
