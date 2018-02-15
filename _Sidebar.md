@@ -7,6 +7,8 @@
 
 ## Project
 * [Project Requirements](https://github.com/bounswe/bounswe2018group2/wiki/Project-Requirements) 
+## Project Description
+* [Description Page](https://github.com/bounswe/bounswe2018group2/wiki/Project-Description)
 
 ## Team Alesta ⚓️ 
 * [Ali Torğutalp](https://github.com/bounswe/bounswe2018group2/wiki/aliturgutalp)
