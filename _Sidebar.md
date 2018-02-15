@@ -2,6 +2,9 @@
 * [Meeting #1 (07.02.2018)](https://github.com/bounswe/bounswe2018group2/wiki/Meeting-%231---07.02.2018)
 * [Meeting #2 (14.02.2018)](https://github.com/bounswe/bounswe2018group2/wiki/Meeting-%232---14.02.2018)
 
+## Client Meeting Notes 📖 
+* [Client Meeting #1 (15.02.2018)](* [Meeting #1 (07.02.2018)](https://github.com/bounswe/bounswe2018group2/wiki/Meeting-%231---07.02.2018))
+
 ## Homeworks
 * [HW #1](https://github.com/bounswe/bounswe2018group2/wiki/Repo-Research-Page) - Research Cool Github Repos
 
