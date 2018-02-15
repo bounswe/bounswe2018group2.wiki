@@ -6,6 +6,7 @@
 * [HW #1](https://github.com/bounswe/bounswe2018group2/wiki/Repo-Research-Page) - Research Cool Github Repos
 
 ## Project
+* [Communication Plan](https://github.com/bounswe/bounswe2018group2/wiki/Communication-Plan)
 * [Description Page](https://github.com/bounswe/bounswe2018group2/wiki/Project-Description)
 * [Project Requirements](https://github.com/bounswe/bounswe2018group2/wiki/Project-Requirements) 
 
