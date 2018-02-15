@@ -11,7 +11,7 @@
 * Zeki Tel
 
 ### Time and Location
-* Computer Engineering Lounge @6.00 PM, 02/15/2018
+* Computer Engineering Lounge @6.00 PM, 02/14/2018
 
 ## Agenda items
 * Preparing a communication plan.
