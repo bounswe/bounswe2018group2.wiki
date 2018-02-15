@@ -43,16 +43,16 @@ p.s. Answers of the questions asked by other groups are also noted.
 4) Complaints
 
     1)  Inappropriate use
-       * An example can be a house cleaning job, which is not in the scope of this project.
-       * There can be a flagging mechanism to prevent inappropriate use.
-       * e.g. if the job gets 10+ flags, delete it
+        * An example can be a house cleaning job, which is not in the scope of this project.
+        * There can be a flagging mechanism to prevent inappropriate use.
+        * e.g. if the job gets 10+ flags, delete it
 
     2)  Displeased customer/freelancer
-       * The complaint mechanism should include a built in complaint list, some possible list items are:
-           - The client did not pay my fee.
-           - I am not satisfied with the finished product.
-           - The client has changed the project description after the agreement.
-           - Other 
+        * The complaint mechanism should include a built in complaint list, some possible list items are:
+            - The client did not pay my fee.
+            - I am not satisfied with the finished product.
+            - The client has changed the project description after the agreement.
+            - Other 
 
     3)  Punishment mechanism: to be determined
 
