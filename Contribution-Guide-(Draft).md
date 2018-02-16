@@ -24,7 +24,7 @@ Since they are not closely related, they should be splitted into two separate is
 * For the tasks that some team members needs to do (like something decided on the meeting), they should create an issue about it and assign it to themselves.
 * For a task that are given to all team members, there shouldn't be only one issue and all team members assigned to it. Every team member should create an issue describing the task and assigning themselves to it.
 ### Resolving an issue
-* After an issue is completed, an entry should be created in the discussion board for feedback.
+* After an issue is completed, a __private__ entry should be created in the discussion board for feedback.
 * An issue should be resolved by a comment that gives a link to the project discussion board's related entry so that every team member can give feedback about it.
 * After some comments that requested changes, the issue owner should create an issue that relates to other issue and describe the requested changes in the description. Also, for this issue to be resolved; the steps above should be followed.
 
