@@ -74,7 +74,7 @@ p.s. Answers of the questions asked by other groups are also noted.
    - a project to a freelancer
    - a suggested fee for the project
    - similar finding after a search
-* The recommendation algorithm could consider vote numbers, credit, number of jobs finished. It is up to us.
+* The recommendation algorithm could consider vote numbers, credit, number of jobs finished, and more. It is up to us.
 
 
 
