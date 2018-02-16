@@ -4,6 +4,11 @@ Welcome to the bounswe2018group2 wiki!
 
 Our goal is to create an platform in which clientele and freelancers can get together, communicate with each other and assign/accept work offers. We plan to have this enviroment support many different fields of work, in order to accomodate the needs of as many customers as possible. The project will be trustworthy and reliable, creating a wonderful medium that allows many unique jobs to be displayed with no risk. You can read a more detailed explanation of the project [here](https://github.com/bounswe/bounswe2018group2/wiki/Project-Description).
 
+## Our Meetings:
+
+We aim to have meetings where every member is present, as we value everyone's opinions when discussing any kind of subject. Of course, this isn't always plausible, so we keep in touch through various other ways of communication.
+We also keep detailed notes of what we have discussed during the meeting, which you can view via the sidebar.
+
 
 ## Our team members:
 * [Ali Torğutalp](https://github.com/bounswe/bounswe2018group2/wiki/aliturgutalp)
