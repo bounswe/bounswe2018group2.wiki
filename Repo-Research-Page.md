@@ -73,3 +73,7 @@ This awesome repository illustrated guide to becoming a web developer. Additiona
 
 ### [Front-end Interview Handbook](https://github.com/yangshun/front-end-interview-handbook)
    This is an open source repository to answer Front-end Developer Interview Questions. What I like is how efficient README.md is used. READ.md is so well-designed and well-organized with a lot of links. Also, topics are successfully seperated and clearly explained in the repository. 
+
+### [Linux](https://github.com/torvalds/linux)
+   There are several guides for kernel developers and users in Linus Torvalds's repository.
+These guides can be rendered in a number of formats, like HTML and PDF. The project is well documented and useful for linux users.
