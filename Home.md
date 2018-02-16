@@ -9,6 +9,8 @@ Our goal is to create an platform in which clientele and freelancers can get tog
 We aim to have meetings where every member is present, as we value everyone's opinions when discussing any kind of subject. Of course, this isn't always plausible, so we keep in touch through various other ways of communication.
 We also keep detailed notes of what we have discussed during the meeting, which you can view via the sidebar.
 
+You can also find our Client Meetings in the same area, where we discuss what is and is not acceptable for our project in public meet-ups.
+
 
 ## Our team members:
 * [Ali Torğutalp](https://github.com/bounswe/bounswe2018group2/wiki/aliturgutalp)
