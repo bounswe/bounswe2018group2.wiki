@@ -22,7 +22,7 @@ Since they are not closely related, they should be splitted into two separate is
     * ✅`Organize README.md` and `Create a sidebar` as separate issues.
 * Since issues specify an action, we can start them with a verb. Like: `Organize the home page in wiki`
 * For the tasks that some team members needs to do (like something decided on the meeting), they should create an issue about it and assign it to themselves.
-* For a task that are given to all team members, there shouldn't be only one issue and all team members assigned to it. Every team member should create an issue describing the task and assigning themselves to it.
+* For a task that are given to all team members, there shouldn't be only one issue and all team members assigned to it. Every team member should create an issue describing the task and assign themselves to it.
 ### Resolving an issue
 * After an issue is completed, a __private__ entry should be created in the discussion board for feedback.
 * An issue should be resolved by a comment that gives a link to the project discussion board's related entry so that every team member can give feedback about it.
