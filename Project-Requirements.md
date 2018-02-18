@@ -20,16 +20,17 @@
 
     * Rating After the Project
         
-        * 
+        * Freelancers should be able to leave a rating about their client, based on their behaviour.
+        * If a freelancer consistently gets good ratings, they should have better visibility in search results.
 
     * Xdxd
         
         * 
 
-* Clients
-    
-    *...
+* Clients  
 
+    * Jobs 
+        * Clients should be able to request a job from a specific freelancer.
 
               
 
