@@ -1,4 +1,4 @@
-(Title:  Meeting #"number_of_the_meeting"  "date_of_the_meeting")
+(Title:  Meeting #"number_of_the_meeting"  "date_of_the_meeting DD/MM/YYYY")
 
 ## Meeting Overview
 
