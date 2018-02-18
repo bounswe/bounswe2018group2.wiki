@@ -32,6 +32,8 @@
     * Jobs 
         * Clients should be able to request a job from a specific freelancer.
         * Clients should be able to search available content if they are looking for something specific.
+        * Clients should be able to select if their job is visible to other clients.
+
 
               
 
@@ -41,6 +43,10 @@
 
 #### Messaging Mechanism
 * There should be messaging mechanism to maintain the communication between freelancer and clients during processes such as payment, asking questions about the status of project.
+
+#### Complaint Mechanism
+* There should be a system to prevent inappropriate use, such as a flagging mechanism.
+* There should be a system for reporting complaints with a check box with possible complaints and an "other" box.
 
 ## 2. Non-functional Requirements
 * Security
