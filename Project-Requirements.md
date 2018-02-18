@@ -43,3 +43,18 @@
 * There should be messaging mechanism to maintain the communication between freelancer and clients during processes such as payment, asking questions about the status of project.
 
 ## 2. Non-functional Requirements
+* Security
+
+* Reliability
+
+* Performance
+
+* Maintainability
+
+* Usability
+
+* Supportability
+
+* Privacy
+
+*
