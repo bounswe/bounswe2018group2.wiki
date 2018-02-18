@@ -48,6 +48,12 @@
 * There should be a system to prevent inappropriate use, such as a flagging mechanism.
 * There should be a system for reporting complaints with a check box with possible complaints and an "other" box.
 
+#### Bidding Mechanism
+* There should be a deadline for bidding.
+* Other bids should be invisible to bidders.
+* If the project description has changed after the bidder has made his/her bid, there should be a notification.
+* We sould ask the winning bidder if he/she still agrees to do the job if the description has changed.
+
 ## 2. Non-functional Requirements
 * Security
 
