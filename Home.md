@@ -1,8 +1,12 @@
 Welcome to the bounswe2018group2 wiki!
 
-## What we aim to do:
+## What We Aim To Do:
 
 Our goal is to create an platform in which clientele and freelancers can get together, communicate with each other and assign/accept work offers. We plan to have this enviroment support many different fields of work, in order to accomodate the needs of as many customers as possible. The project will be trustworthy and reliable, creating a wonderful medium that allows many unique jobs to be displayed with no risk. You can read a more detailed explanation of the project [here](https://github.com/bounswe/bounswe2018group2/wiki/Project-Description).
+
+## The Project's Requirements:
+
+We keep track of what kind of requirements our project should have in order to accomplish what we aim to do. These requirements are consistently updated as we meet up, talk to our clients, and come up with new ideas. You can follow the current situation of our requirements list [here](https://github.com/bounswe/bounswe2018group2/wiki/Project-Requirements).
 
 ## Our Meetings:
 
