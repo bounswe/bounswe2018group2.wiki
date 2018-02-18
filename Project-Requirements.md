@@ -18,12 +18,12 @@
     * Communication
         * 
 
-    * Rating After the Project
+    * Rating and Comment After the Project
         
-        * Freelancers should be able to leave a rating about their client, based on their behaviour.
-        * If a freelancer consistently gets good ratings, they should have better visibility in search results.
+        * Freelancers should be able to leave a rating and comment about their client, based on their behaviour.
+        * If a freelancer consistently gets good ratings or comments, they should have better visibility in search results.
 
-    * Xdxd
+    * 
         
         * 
 
@@ -31,9 +31,15 @@
 
     * Jobs 
         * Clients should be able to request a job from a specific freelancer.
+        * Clients should be able to search available content if they are looking for something specific.
 
               
 
-### 1.2 System Requirements
+### 1.b System Requirements
+#### Recommendation Mechanism
+* There should be recommendation mechanism to check the quality of freelancer according to their experiences or interest areas. 
+
+#### Messaging Mechanism
+* There should be messaging mechanism to maintain the communication between freelancer and clients during processes such as payment, asking questions about the status of project.
 
 ## 2. Non-functional Requirements
