@@ -4,6 +4,9 @@ I thought we need a little starting point to discuss how should we contribute to
 
 I'm going the present my ideas in the following order: Issue management, Discussion Board management and Project board (the board that has cards) and some little things about how should we work :)
 
+## Meeting Notes
+So that we can have a fixed structure in our meeting notes, here is the ([draft] (https://github.com/bounswe/bounswe2018group2/wiki/Meeting-Notes-Draft))
+
 ## Issue Management
 ### Creating an issue
 * Our understanding of an issue simply means something to do. So, our issues should contain a point of action.
