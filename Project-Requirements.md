@@ -16,13 +16,16 @@
         * Freelancers should be able to take charge of a for the discussed price.
 
     * Communication
-        * Freelancers should be able to communicate with clients via direct message.
+        * 
 
     * Rating and Comment After the Project
         
         * Freelancers should be able to leave a rating and comment about their client, based on their behaviour.
         * If a freelancer consistently gets good ratings or comments, they should have better visibility in search results.
 
+    * 
+        
+        * 
 
 * Clients  
 
@@ -51,6 +54,10 @@
 * If the project description has changed after the bidder has made his/her bid, there should be a notification.
 * We sould ask the winning bidder if he/she still agrees to do the job if the description has changed.
 
+#### Search Mechanism
+* Users should be able to search semantically with the help of user-define tags.
+* Users should be able to advanced search in terms of creator, date, topic, budget. 
+
 ## 2. Non-functional Requirements
 * Security
 
@@ -65,5 +72,3 @@
 * Supportability
 
 * Privacy
-
-*
