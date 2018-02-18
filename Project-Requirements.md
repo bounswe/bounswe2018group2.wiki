@@ -16,16 +16,13 @@
         * Freelancers should be able to take charge of a for the discussed price.
 
     * Communication
-        * 
+        * Freelancers should be able to communicate with clients via direct message.
 
     * Rating and Comment After the Project
         
         * Freelancers should be able to leave a rating and comment about their client, based on their behaviour.
         * If a freelancer consistently gets good ratings or comments, they should have better visibility in search results.
 
-    * 
-        
-        * 
 
 * Clients  
 
