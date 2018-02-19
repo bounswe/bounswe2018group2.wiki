@@ -13,7 +13,8 @@
      * 1.2.1.2.1. Freelancers should set a preference to see the type of the job that they desire most.
      * 1.2.1.2.2. Freelancers should see the projects page and detailed description.
      * 1.2.1.2.3. Freelancers should be able to apply(bid) on a project.
-     * 1.2.1.2.4. Freelancers should be able to take charge of a for the discussed price.
+     * 1.2.1.2.4. Freelancers should be able to take charge of a project for the discussed price.
+     * 1.2.1.2.5. Freelancers should be able to drop(sign off) a project.
 
    * 1.2.1.3. Communication
 
@@ -26,6 +27,7 @@
         * 1.2.2.1.1. Clients should be able to request a job from a specific freelancer.
         * 1.2.2.1.2. Clients should be able to search available content if they are looking for something specific.
         * 1.2.2.1.3. Clients should be able to select if their job is visible to other clients.
+        * 1.2.2.1.4. Clients should be able to cancel a job when there are no freelancers that have taken the job.
 
 
 ### 2. System Requirements
