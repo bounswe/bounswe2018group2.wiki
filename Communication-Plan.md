@@ -5,3 +5,4 @@
 | **Whatsapp** | For urgent action items and general communication | - |
 | **Discord** | For online meetings | When necessary |
 | **Phone Calls** | Directly contacting another team member | - |
+| **Piazza** | For Customer's demands | When Needed |
