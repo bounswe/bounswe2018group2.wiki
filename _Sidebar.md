@@ -12,7 +12,8 @@
 ## Project
 * [Communication Plan](https://github.com/bounswe/bounswe2018group2/wiki/Communication-Plan)
 * [Description Page](https://github.com/bounswe/bounswe2018group2/wiki/Project-Description)
-* [Project Requirements](https://github.com/bounswe/bounswe2018group2/wiki/Project-Requirements) 
+* [Project Requirements](https://github.com/bounswe/bounswe2018group2/wiki/Project-Requirements)
+* [Discussion Board](https://github.com/orgs/bounswe/teams/bounswe2018group2) 
 
 ## Team Alesta ⚓️ 
 * [Ali Torğutalp](https://github.com/bounswe/bounswe2018group2/wiki/aliturgutalp)
@@ -22,6 +23,5 @@
 * [Harun Eren](https://github.com/bounswe/bounswe2018group2/wiki/haruneren)
 * [Huriye Özdemir](https://github.com/bounswe/bounswe2018group2/wiki/huriozdmr)
 * [Nilsu Pamuk (Communicator)](https://github.com/bounswe/bounswe2018group2/wiki/Nilsu-Pamuk)
-* [Selamettin Dirik]()
 * [Şükrü Can Gültop](https://github.com/bounswe/bounswe2018group2/wiki/Şükrü-Can-Gültop)
 * [Zeki Tel](https://github.com/bounswe/bounswe2018group2/wiki/Zeki-TEL)
