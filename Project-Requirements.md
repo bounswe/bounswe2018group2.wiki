@@ -2,6 +2,8 @@
 
 ## Glossary 
 
+**User:** A person who can interact with the website in any shape or form.
+
 **Freelancer:** A person who does work or provides services without being tied to an employer.
 
 **Client:** A person or organization using the services of a professional person or company.
