@@ -6,11 +6,15 @@
 
 **Client:** A person or organization using the services of a professional person or company.
 
+**Guest:** An outsider who has not yet registered to the applicaation, with limited accessibility.
+
 **Job:** A non-specific task that clients offer which can be completed by a freelancer who has provided the highest bid.
 
 **Bidding:** The act of offering a price for any given task.
 
-**Rating:** A star based system that describes how satisfied freelancers were with their clients, and vice versa. 
+**Rating:** A star based system that describes how satisfied freelancers were with their clients, and vice versa.,
+
+**Flagging:** Reporting misbehaviour of a user. 
 
 ## Functional Requirements
 ### 1. User Requirements
