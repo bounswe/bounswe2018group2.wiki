@@ -24,7 +24,7 @@
 ### 1. User Requirements
 **1.1 Guests**
  * 1.1.1. Guests shall be able to sign-up anytime.
- * 1.1.2. Guests shall be able to visit the sites 'about page'
+ * 1.1.2. Guests shall be able to visit the site's 'about page'
  * 1.1.3. Guests shall be able to see the tutorials and relative materials.
  * 1.1.4. Guests shall be able to see the projects' headline and brief descriptions.
 
@@ -77,8 +77,13 @@
 
 ## Non-functional Requirements
 * Security
+    *  Users shall register with valid information.
+    *  Users shall be protected from unauthorised login attempts.
 
 * Reliability
+    *  The system shall have an uptime of at least 95%.
+    *  In case of a downtime, the system shall recover in under 48 hours.
+    *  Data shall be backed up regularly to minimize loss of information.
 
 * Performance
 
