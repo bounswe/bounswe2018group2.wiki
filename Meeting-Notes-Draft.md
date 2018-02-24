@@ -23,5 +23,5 @@
 ## Assignments
 | Assignee  | Assignment |  Deadline |
 | ------------- | ------------- | -------------|
-| - | - | - |
+| - | - | DD/MM/YYYY; HH:MM |
 | - | - | - |
