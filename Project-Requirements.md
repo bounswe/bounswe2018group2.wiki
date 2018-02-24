@@ -12,6 +12,8 @@
 
 **Job:** A non-specific task that clients offer which can be completed by a freelancer who has provided the highest bid.
 
+**Deadline:** The final date before a job can be bid on. Alternatively, the final date before a job has to be finished. 
+
 **Bidding:** The act of offering a price for any given task.
 
 **Rating:** A star based system that describes how satisfied freelancers were with their clients, and vice versa.,
