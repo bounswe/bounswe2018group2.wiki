@@ -43,7 +43,7 @@
 | ------------- | ------------- | -------------|
 | Bartu İnce | reorganizing glossary part of the project requirements. | - |
 | Huriye Özdemir ,  Ali Torğutalp, Şükrü Can Gültop, Fatih Mehmet Kiriş | Adding specifications to nonfunctional requirements. | - |
-| Ergün Erdoğmuş, Nilsu Pamuk, Bartu İnce, Harun Eren | Adjust the wiki's Requirements page according to feedback | - |
+| Ergün Erdoğmuş, Nilsu Pamuk, Bartu İnce, Harun Eren, Ali Torgutalp | Adjust the wiki's Requirements page according to feedback | - |
 | Zeki Tel |  participating client meeting and taking notes. | - |
 | All members | preparing project plan | 26.03.2018 |
 | Bartu İnce | creating discord group | 24.03.2018; 22:30 |
