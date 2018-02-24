@@ -78,7 +78,13 @@
 ## Non-functional Requirements
 * Security
     *  Users shall register with valid information.
-    *  Users shall be protected from unauthorised login attempts.
+    *  The system shall support the "Secure Hyper Text Transfer Protocol".
+    *  The database that is archieved user password shall be hashed and crypted.
+    *  Unsuccessful five consecutive logon attempts shall be blocked.
+    *  Users shall be forced to have complex and at least 8 characters password.
+    *  The system shall have 3D-secure for payment processes.
+    *  The system shall have CAPTCHA mechanism to be protected against Ddos attacks.
+    *  The system shall backup all data and store in different places.
 
 * Reliability
     *  The system shall have an uptime of at least 95%.
