@@ -29,7 +29,7 @@
     4. Discord 
     5. Phone calls
 
-For more detailed information visit the [Communication Plan] page.
+For more detailed information visit the [Communication Plan](https://github.com/bounswe/bounswe2018group2/wiki/Communication-Plan) page.
 
 2. About The Project
     1. We went thorough the project description(**Freelancer Project**)
