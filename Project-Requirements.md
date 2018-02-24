@@ -18,7 +18,11 @@
 
 **Rating:** A star based system that describes how satisfied freelancers were with their clients, and vice versa.,
 
-**Flagging:** Reporting misbehaviour of a user. 
+**Flagging:** Reporting misbehaviour of a user.
+
+**Captcha:** A computer program or system intended to distinguish human from machine input.
+
+**3D-Secure:** A security protocol to prevent fraud in transactions with credit and debit cards online.
 
 ## Functional Requirements
 ### 1. User Requirements
@@ -82,9 +86,10 @@
     *  The database that is archieved user password shall be hashed and crypted.
     *  Unsuccessful five consecutive logon attempts shall be blocked.
     *  Users shall be forced to have complex and at least 8 characters password.
-    *  The system shall have 3D-secure for payment processes.
+    *  The system shall have 3D-Secure Payment for payment processes.
     *  The system shall have CAPTCHA mechanism to be protected against Ddos attacks.
-    *  The system shall backup all data and store in different places.
+    *  The system backups shall be stored in different places.
+    *  The product shall notify customers of changes to its information policy. 
 
 * Reliability
     *  The system shall have an uptime of at least 95%.
@@ -92,11 +97,17 @@
     *  Data shall be backed up regularly to minimize loss of information.
 
 * Performance
-
+    *  The system shall respond to requests within 1 second to avoid interrupting.
+    *  The system should be able to handle at most 250 active users at any time.
+    *  The system shall be able to process 70 payment transactions per second
+    
 * Maintainability
 
 * Usability
+    *  Language of the web site shall be English and Turkish.
 
 * Supportability
 
-* Privacy
+* Availability
+    *  The system shall meet or exceed 99.99% uptime.
+    *  Less than 20 seconds shall be needed to restart the system after a failure.
