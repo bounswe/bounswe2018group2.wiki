@@ -83,11 +83,11 @@
 * Security
     *  Users shall register with valid information.
     *  The system shall support the "Secure Hyper Text Transfer Protocol".
-    *  The database that is archieved user password shall be hashed and crypted.
-    *  Unsuccessful five consecutive logon attempts shall be blocked.
-    *  Users shall be forced to have complex and at least 8 characters password.
+    *  The database that archives user passwords shall be hashed and crypted.
+    *  Five consecutive unsuccessful log-on attempts shall result in a block.
+    *  Users shall be forced to have a complex password that is least 8 characters long.
     *  The system shall have 3D-Secure Payment for payment processes.
-    *  The system shall have CAPTCHA mechanism to be protected against Ddos attacks.
+    *  The system shall have a CAPTCHA mechanism to be protected against DDOS attacks.
     *  The system backups shall be stored in different places.
     *  The product shall notify customers of changes to its information policy. 
 
@@ -97,7 +97,7 @@
     *  Data shall be backed up regularly to minimize loss of information.
 
 * Performance
-    *  The system shall respond to requests within 1 second to avoid interrupting.
+    *  The system shall respond to requests within 5 seconds to avoid interruptions.
     *  The system should be able to handle at most 250 active users at any time.
     *  The system shall be able to process 70 payment transactions per second
     
@@ -107,6 +107,8 @@
     *  Language of the web site shall be English and Turkish.
 
 * Supportability
+    *  The system shall support all modern web browsers.
+    *  The system's application shall work on both Android and iOS.
 
 * Availability
     *  The system shall meet or exceed 99.99% uptime.
