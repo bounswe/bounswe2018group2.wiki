@@ -4,7 +4,7 @@
 * [Meeting #3 (21.02.2018)](https://github.com/bounswe/bounswe2018group2/wiki/Meeting-%233-21.02.2018)
 * [Meeting #4 (24.02.2018)](https://github.com/bounswe/bounswe2018group2/wiki/Meeting-%234-(24.02.2018))
 
-## Client Meeting Notes 📖 
+## Client Meeting Notes 👨‍🎨
 * [Client Meeting #1 (15.02.2018)](https://github.com/bounswe/bounswe2018group2/wiki/Client-Meeting-%231--15.02.2018)
 
 ## Homeworks
@@ -14,7 +14,8 @@
 * [Communication Plan](https://github.com/bounswe/bounswe2018group2/wiki/Communication-Plan)
 * [Description Page](https://github.com/bounswe/bounswe2018group2/wiki/Project-Description)
 * [Project Requirements](https://github.com/bounswe/bounswe2018group2/wiki/Project-Requirements)
-* [Discussion Board](https://github.com/orgs/bounswe/teams/bounswe2018group2) 
+* [Discussion Board](https://github.com/orgs/bounswe/teams/bounswe2018group2)
+* [Project Plan](https://github.com/bounswe/bounswe2018group2/wiki/Project-Plan)
 
 ## Team Alesta ⚓️ 
 * [Ali Torğutalp](https://github.com/bounswe/bounswe2018group2/wiki/aliturgutalp)
