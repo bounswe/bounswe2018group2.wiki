@@ -24,7 +24,6 @@ You can also find our Client Meetings in the same area, where we discuss what is
 * [Harun Eren](https://github.com/bounswe/bounswe2018group2/wiki/haruneren)
 * [Huriye Özdemir](https://github.com/bounswe/bounswe2018group2/wiki/huriozdmr)
 * [Nilsu Pamuk (Communicator)](https://github.com/bounswe/bounswe2018group2/wiki/Nilsu-Pamuk)
-* [Selamettin Dirik]()
 * [Şükrü Can Gültop](https://github.com/bounswe/bounswe2018group2/wiki/Şükrü-Can-Gültop)
 * [Zeki Tel](https://github.com/bounswe/bounswe2018group2/wiki/Zeki-TEL)
 
