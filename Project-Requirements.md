@@ -96,7 +96,7 @@
 
 * 3.2.1. The system shall have an uptime of at least 95%.    
 * 3.2.2. In case of a downtime, the system shall recover in under 48 hours.    
-* 3.2.3. Data shall be backed up regularly to minimize loss of information.
+* 3.2.3. Data shall be backed up regularly to minimize loss of information(partly backups daily and full backups weekly).
 
 #### 3.3. Performance
 
