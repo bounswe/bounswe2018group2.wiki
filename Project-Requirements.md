@@ -84,38 +84,30 @@
     
 * 3.1.1. Users shall register with valid information.    
 * 3.1.2. The system shall support the "Secure Hyper Text Transfer Protocol".
-* 3.1.3. The database that archives user passwords shall be hashed and crypted.    
-* 3.1.4. Five consecutive unsuccessful log-on attempts shall result in a block.    
-* 3.1.5. Users shall be forced to have a complex password that is least 8 characters long.    
-* 3.1.6. The system shall have 3D-Secure Payment for payment processes.    
-* 3.1.7. The system shall have a CAPTCHA mechanism to be protected against DDOS attacks.    
-* 3.1.8. The system backups shall be stored in different places.
-* 3.1.9. The product shall notify customers of changes to its information policy. 
+* 3.1.3. The database that archives user passwords shall be hashed and crypted.        
+* 3.1.4. Users shall be forced to have a complex password that is least 8 characters long.    
+* 3.1.5. The system shall have 3D-Secure Payment for payment processes.    
+* 3.1.6. The system shall have a CAPTCHA mechanism to be protected against DDOS attacks.    
+* 3.1.7. The system backups shall be stored in different places.
+* 3.1.8. The product shall notify customers of changes to its information policy. 
 
 #### 3.2. Reliability
-
-* 3.2.1. The system shall have an uptime of at least 95%.    
+   
 * 3.2.2. In case of a downtime, the system shall recover in under 48 hours.    
 * 3.2.3. Data shall be backed up regularly to minimize loss of information(partly backups daily and full backups weekly).
 
 #### 3.3. Performance
 
 * 3.3.1. The system shall respond to requests within 5 seconds to avoid interruptions.
-* 3.3.2. The system should be able to handle at most 250 active users at any time.
+* 3.3.2. The system should be able to handle at least 250 online users at any time.
 * 3.3.3. The system shall be able to process 70 payment transactions per second
-    
-#### 3.4. Maintainability
 
-#### 3.5. Usability
+#### 3.4. Usability
 
-* 3.5.1. Language of the web site shall be English and Turkish.
+* 3.4.1. Language of the web site shall be English and Turkish.
 
-#### 3.6. Supportability
-* 3.6.1. The system shall support all modern web browsers.
-* 3.6.2. The system's application shall work on both Android and iOS.
-
-#### 3.7. Availability
-* 3.7.1. The system shall meet or exceed 99.99% uptime.
-* 3.7.2. Less than 20 seconds shall be needed to restart the system after a failure.
-* 3.7.3. The system shall be able to support chrome browser version 60 and firefox 57("quantum") and upper versions.
-* 3.7.4. The system shall have an Android application which should work at Android 6.0 and upper versions.
+#### 3.5. Availability
+* 3.5.1. The system shall meet or exceed 99% uptime.
+* 3.5.2. Less than 20 seconds shall be needed to restart the system after a failure.
+* 3.5.3. The system shall be able to support chrome browser version 60 and firefox 57("quantum") and upper versions.
+* 3.5.4. The system shall have an Android application which should work at Android 6.0 and upper versions.
