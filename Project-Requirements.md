@@ -77,7 +77,7 @@
 
 #### 2.5. Search Mechanism
 * 2.5.1. Users shall be able to search semantically with the help of user-defined tags.
-* 2.5.2. Users shall be able to advanced search in terms of creator, date, topic, budget. 
+* 2.5.2. Users shall be able to advanced search in terms of creator, date, category, budget. 
 
 ## Non-functional Requirements
 * Security
@@ -100,12 +100,9 @@
     *  The system shall respond to requests within 5 seconds to avoid interruptions.
     *  The system should be able to handle at most 250 active users at any time.
     *  The system shall be able to process 70 payment transactions per second
-    
-* Maintainability
-
 * Usability
     *  Language of the web site shall be English and Turkish.
-
+    *  The sign up process shall be easy and not complicated.
 * Supportability
     *  The system shall support all modern web browsers.
     *  The system's application shall work on both Android and iOS.
@@ -113,3 +110,4 @@
 * Availability
     *  The system shall meet or exceed 99.99% uptime.
     *  Less than 20 seconds shall be needed to restart the system after a failure.
+    *  The system shall be able to support chrome browser 60, firefox browser 57("quantum") and upper versions.
