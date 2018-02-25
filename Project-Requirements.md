@@ -77,37 +77,43 @@
 
 #### 2.5. Search Mechanism
 * 2.5.1. Users shall be able to search semantically with the help of user-defined tags.
-* 2.5.2. Users shall be able to advanced search in terms of creator, date, category, budget. 
+* 2.5.2. Users shall be able to advanced search in terms of creator, date, topic, budget. 
 
-## Non-functional Requirements
-* Security
-    *  Users shall register with valid information.
-    *  The system shall support the "Secure Hyper Text Transfer Protocol".
-    *  The database that archives user passwords shall be hashed and crypted.
-    *  Five consecutive unsuccessful log-on attempts shall result in a block.
-    *  Users shall be forced to have a complex password that is least 8 characters long.
-    *  The system shall have 3D-Secure Payment for payment processes.
-    *  The system shall have a CAPTCHA mechanism to be protected against DDOS attacks.
-    *  The system backups shall be stored in different places.
-    *  The product shall notify customers of changes to its information policy. 
+## 3. Non-functional Requirements
+#### 3.1 Security
+    
+* 3.1.1. Users shall register with valid information.    
+* 3.1.2. The system shall support the "Secure Hyper Text Transfer Protocol".
+* 3.1.3. The database that archives user passwords shall be hashed and crypted.    
+* 3.1.4. Five consecutive unsuccessful log-on attempts shall result in a block.    
+* 3.1.5. Users shall be forced to have a complex password that is least 8 characters long.    
+* 3.1.6. The system shall have 3D-Secure Payment for payment processes.    
+* 3.1.7. The system shall have a CAPTCHA mechanism to be protected against DDOS attacks.    
+* 3.1.8. The system backups shall be stored in different places.
+* 3.1.9. The product shall notify customers of changes to its information policy. 
 
-* Reliability
-    *  The system shall have an uptime of at least 95%.
-    *  In case of a downtime, the system shall recover in under 48 hours.
-    *  Data shall be backed up regularly to minimize loss of information.
+#### 3.2. Reliability
 
-* Performance
-    *  The system shall respond to requests within 5 seconds to avoid interruptions.
-    *  The system should be able to handle at most 250 active users at any time.
-    *  The system shall be able to process 70 payment transactions per second
-* Usability
-    *  Language of the web site shall be English and Turkish.
-    *  The sign up process shall be easy and not complicated.
-* Supportability
-    *  The system shall support all modern web browsers.
-    *  The system's application shall work on both Android and iOS.
+* 3.2.1. The system shall have an uptime of at least 95%.    
+* 3.2.2. In case of a downtime, the system shall recover in under 48 hours.    
+* 3.2.3. Data shall be backed up regularly to minimize loss of information.
 
-* Availability
-    *  The system shall meet or exceed 99.99% uptime.
-    *  Less than 20 seconds shall be needed to restart the system after a failure.
-    *  The system shall be able to support chrome browser 60, firefox browser 57("quantum") and upper versions.
+#### 3.3. Performance
+
+* 3.3.1. The system shall respond to requests within 5 seconds to avoid interruptions.
+* 3.3.2. The system should be able to handle at most 250 active users at any time.
+* 3.3.3. The system shall be able to process 70 payment transactions per second
+    
+#### 3.4. Maintainability
+
+#### 3.5. Usability
+
+* 3.5.1. Language of the web site shall be English and Turkish.
+
+#### 3.6. Supportability
+* 3.6.1. The system shall support all modern web browsers.
+* 3.6.2. The system's application shall work on both Android and iOS.
+
+#### 3.7. Availability
+* 3.7.1. The system shall meet or exceed 99.99% uptime.
+* 3.7.2. Less than 20 seconds shall be needed to restart the system after a failure.
