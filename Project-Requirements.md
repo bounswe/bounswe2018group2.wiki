@@ -106,6 +106,8 @@
     
 #### 3.4. Maintainability
 
+* 3.4.1. System shall be adaptable to change.
+* 3.4.2. System shall be modifiable easily.
 #### 3.5. Usability
 
 * 3.5.1. Language of the web site shall be English and Turkish.
@@ -115,5 +117,6 @@
 * 3.6.2. The system's application shall work on both Android and iOS.
 
 #### 3.7. Availability
+
 * 3.7.1. The system shall meet or exceed 99.99% uptime.
 * 3.7.2. Less than 20 seconds shall be needed to restart the system after a failure.
