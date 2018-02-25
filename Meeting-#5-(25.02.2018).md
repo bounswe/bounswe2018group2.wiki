@@ -27,5 +27,5 @@
 ## Assignments
 | Assignee  | Assignment |  Deadline |
 | ------------- | ------------- | -------------|
-| Everyone | Edit Project Requirements according to feedback | 23.59 |
+| Everyone | Edit Project Requirements according to feedback | 25.02.2018; 23.59 |
 | Ergün Erdoğmuş | Add PDF format of Project Libre | Now!🚀 |
