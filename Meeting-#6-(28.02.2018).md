@@ -10,7 +10,7 @@
 * Computer Engineering Lounge @6.00 PM, 28/02/2018 
 
 ## Agenda items
-*
+* Should we have a resources part on our side bar?
 *
 
 ## Meeting Notes
