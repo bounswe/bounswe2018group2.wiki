@@ -4,6 +4,7 @@
 * [Meeting #3 (21.02.2018)](https://github.com/bounswe/bounswe2018group2/wiki/Meeting-%233-21.02.2018)
 * [Meeting #4 (24.02.2018)](https://github.com/bounswe/bounswe2018group2/wiki/Meeting-%234-(24.02.2018))
 * [Meeting #5 (25.02.2018)](https://github.com/bounswe/bounswe2018group2/wiki/Meeting-%235-(25.02.2018))
+* [Meeting #6 (28.02.2018)](https://github.com/bounswe/bounswe2018group2/wiki/Meeting-%236-(28.02.2018))
 
 ## Client Meeting Notes 👨‍🎨
 * [Client Meeting #1 (15.02.2018)](https://github.com/bounswe/bounswe2018group2/wiki/Client-Meeting-%231--15.02.2018)
