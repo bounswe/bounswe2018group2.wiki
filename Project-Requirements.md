@@ -16,6 +16,8 @@
 
 **Bidding:** The act of offering a price for any given task.
 
+**Bidder:** The person who does the bidding.
+
 **Rating:** A star based system that describes how satisfied freelancers were with their clients, and vice versa.,
 
 **Flagging:** Reporting misbehaviour of a user.
@@ -40,6 +42,7 @@
      * 1.2.1.2.3. Freelancers shall be able to apply(bid) on a project.
      * 1.2.1.2.4. Freelancers shall be able to take charge of a project for the discussed price.
      * 1.2.1.2.5. Freelancers shall be able to drop(sign off) a project.
+     
 
    * 1.2.1.2. Communication
      * 1.2.1.3.1. Freelancers and clients shall be able to communicate with each other during the job and after the job is done.
@@ -56,11 +59,13 @@
      * 1.2.2.1.3. Clients shall be able to select if their job is visible to other clients.
      * 1.2.2.1.4. Clients shall be able to cancel a job when there are no freelancers that have taken the job.
      * 1.2.2.1.5. Clients shall be able to change the description of a job during bidding.
+     * 1.2.2.1.6. Clients shall be able to edit a project.
 
 
 ### 2. System Requirements
 #### 2.1. Recommendation Mechanism
   * 2.1.1. There shall be a recommendation mechanism that offers freelancers to clients according to their past job requests. 
+  * 2.1.2. There shall be a recommendation mechanism that offers jobs to freelancers according to their profile. 
 
 #### 2.2. Messaging Mechanism
 * 2.2.1. There shall be a messaging mechanism to maintain the communication between freelancers and clients during processes such as payment, asking questions about the status of project.
@@ -70,14 +75,18 @@
 * 2.3.2. There shall be a system for reporting complaints with a check box with possible complaints and an "other" box.
 
 #### 2.4. Bidding Mechanism
-* 2.4.1. There shall be a deadline for bidding.
-* 2.4.2. Other bids shall be invisible to bidders.
-* 2.4.3. The system shall provide a notification mechanism for both parties about a change in the project status.
-* 2.4.4. The winning bidder shall receive a confirmation on whether they still agree to do the job if the description has been modified.
+* 2.4.1. Other bids shall be invisible to bidders.
+
 
 #### 2.5. Search Mechanism
 * 2.5.1. Users shall be able to search semantically with the help of user-defined tags.
 * 2.5.2. Users shall be able to advanced search in terms of creator, date, topic, budget. 
+
+#### 2.6. Notification Mechanism
+* 2.6.1. When the freelancer makes a bid to the job of the client, the system shall send a notification to client.
+* 2.6.2. When a user recieves a message, the system shall send notification to user.
+* 2.6.3. When the job description is changed by client, the involved freelancer shall get a notificaton.
+* 2.6.4. When the freelancer wins a bidding, the freelancer shall get a notification.
 
 ## 3. Non-functional Requirements
 #### 3.1 Security
