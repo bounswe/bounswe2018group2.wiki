@@ -11,8 +11,9 @@
 
 ## Agenda items
 * Should we have a resources part on our side bar? If yes, what should be there?
-* talk about creating user stories considering personas, user stories, acceptance criteria.
+* Talk about creating user stories considering personas, user stories, acceptance criteria.
 * Discuss ideas for mock-ups.
+* Discuss possible project plan improvements considering the feedback.
 * Decide on assignment distribution.
 
 ## Meeting Notes
