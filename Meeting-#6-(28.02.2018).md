@@ -1,10 +1,13 @@
 ## Meeting Overview
 
 ### Attendees
-* 
-*
-* 
-
+* Ali Torğutalp
+* Bartu İnce
+* Ergün Erdoğmuş
+* Fatih Kiriş
+* Nilsu Pamuk
+* Şükrü Can Gültop
+* Zeki Tel
 
 ### Time and Location
 * Computer Engineering Lounge @6.00 PM, 28/02/2018 
