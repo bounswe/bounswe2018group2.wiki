@@ -20,11 +20,16 @@
 * Decide on assignment distribution.
 
 ## Meeting Notes
-1)
-
+1)We all liked the idea of having a resources part on our sidebar.
 2)
+3)
+4)
 ## Assignments
 | Assignee  | Assignment |  Deadline |
 | ------------- | ------------- | -------------|
-| - | - | DD/MM/YYYY; HH:MM |
-| - | - | - |
+| Bartu| Work on first drafts of the mockups |05/03/2018; 09:59 |
+| Ergün| Edit the project plan |05/03/2018; 09:59 |
+| Nilsu| Document the stories written in class in wiki |05/03/2018; 09:59 |
+| Bartu, Şükrücan,Zeki | Work on the mockups of freelancer on mobile(translator story) | 05/03/2018; 09:59 |
+| Ergün, Fatih, Harun | Work on the mockups of client on web(painting story)| 05/03/2018; 09:59 |
+| Ali, Nilsu, Huriye| Work on the mockups of freelancer on web(developer story) | 05/03/2018; 09:59 |
