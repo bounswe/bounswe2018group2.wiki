@@ -21,6 +21,7 @@
 
 ## Resources
 * [Discussion Board](https://github.com/orgs/bounswe/teams/bounswe2018group2)
+* [Contribution Guide](https://github.com/bounswe/bounswe2018group2/wiki/Contribution-Guide-(Draft))
 
 ## Team Alesta ⚓️ 
 * [Ali Torğutalp](https://github.com/bounswe/bounswe2018group2/wiki/aliturgutalp)
