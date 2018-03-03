@@ -13,11 +13,14 @@
 * [HW #1](https://github.com/bounswe/bounswe2018group2/wiki/Repo-Research-Page) - Research Cool Github Repos
 
 ## Project
-* [Communication Plan](https://github.com/bounswe/bounswe2018group2/wiki/Communication-Plan)
 * [Description Page](https://github.com/bounswe/bounswe2018group2/wiki/Project-Description)
+* [Communication Plan](https://github.com/bounswe/bounswe2018group2/wiki/Communication-Plan)
 * [Project Requirements](https://github.com/bounswe/bounswe2018group2/wiki/Project-Requirements)
-* [Discussion Board](https://github.com/orgs/bounswe/teams/bounswe2018group2)
 * [Project Plan](https://github.com/bounswe/bounswe2018group2/wiki/Project-Plan)
+* [User Stories](https://github.com/bounswe/bounswe2018group2/wiki/User-Stories)
+
+## Resources
+* [Discussion Board](https://github.com/orgs/bounswe/teams/bounswe2018group2)
 
 ## Team Alesta ⚓️ 
 * [Ali Torğutalp](https://github.com/bounswe/bounswe2018group2/wiki/aliturgutalp)
