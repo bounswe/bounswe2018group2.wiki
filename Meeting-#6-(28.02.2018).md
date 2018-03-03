@@ -21,9 +21,13 @@
 
 ## Meeting Notes
 1)We all liked the idea of having a resources part on our sidebar.
+
 2)We decided using the stories created in class for our mockups.
+
 3)We decided to add other user stories as well.
+
 4)We decided that the details are very important for mockups but we should decide on the details after the first drafts.
+
 5)We found out through the feedbacks, that our milestones were not clear, eventhough we thought that the bold names were milestones. That should be cleared.
 
 
