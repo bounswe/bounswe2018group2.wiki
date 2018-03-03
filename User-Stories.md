@@ -43,3 +43,28 @@ As a freelance translator, I can look for jobs suitable for me and bid for them 
 * deadline of the job
 
 * fee range of the job
+
+* number of words to be translated
+
+
+## User Profile #3
+
+| User #3  |  Mert Çağlar Sezgin|
+|-----------------|----------------- |
+| Age  | 33|
+| Profile| Is a developer. Lives in İzmir  |
+| Experience | Has experience in C++, Java, Python.... |
+|Goal |  ?|
+
+
+### User Story 
+
+As a freelance developer, I can look for jobs suitable for me and bid for them . 
+
+### Acceptance Criterias
+
+* definition of the job
+
+* deadline of the job
+
+* fee range of the job
