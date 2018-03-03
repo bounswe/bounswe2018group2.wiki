@@ -14,8 +14,11 @@ As a client I can open a job, so that a freelancer artist can paint a picture fo
 ### Acceptance Criterias
 
 *portfolio of the freelancer 
-*experience of the freelancer 
+
+*experience of the freelancer
+ 
 *fee of the freelancer 
+
 *possible delivery time 
 
 
@@ -36,5 +39,7 @@ As a freelance translator, I can look for jobs suitable for me and bid for them 
 ### Acceptance Criterias
 
 *definition of the job
+
 *deadline of the job
+
 *fee range of the job
