@@ -27,4 +27,14 @@ As a client I can open a job, so that a freelancer artist can paint a picture fo
 | Age  | 22|
 | Profile| Lives in İstanbul. Is bilingual, mother french - father turkish. Born in France. Is a student in Galatasaray University. Can translate English, Turkish and French both ways.  |
 | Experience | Translated french movies' subtitles to Turkish and English for Netflix |
-|Goal | Wants to make some money through a freelance translating job, so that she can work on her own time |
+|Goal | Wants to make some money through a freelance translating job, so that she can work on her own time instead of having a full time job which intersects with school |
+
+### User Story 
+
+As a freelance translator, I can look for jobs suitable for me and bid for them . 
+
+### Acceptance Criterias
+
+*definition of the job
+*deadline of the job
+*fee range of the job
