@@ -9,7 +9,7 @@
 
 ### User Story 
 
-As a client I can open a job, so that a freelancer artist can paint a picture for me. 
+As a client I can open a job, so that a freelancer artist can paint a picture for me. I can choose someone with expertise in oil painting to be specific.
 
 ### Acceptance Criterias
 
@@ -34,7 +34,7 @@ As a client I can open a job, so that a freelancer artist can paint a picture fo
 
 ### User Story 
 
-As a freelance translator, I can look for jobs suitable for me and bid for them . 
+As a freelance translator, I can look for jobs suitable for me and bid for them. I can also look for jobs that are not too long, just within my acceptable range. 
 
 ### Acceptance Criterias
 
@@ -59,7 +59,7 @@ As a freelance translator, I can look for jobs suitable for me and bid for them 
 
 ### User Story 
 
-As a freelance developer, I can look for jobs suitable for me and bid for them . 
+As a freelance developer, I can look for jobs suitable for me and bid for them. 
 
 ### Acceptance Criterias
 
