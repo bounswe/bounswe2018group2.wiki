@@ -3,8 +3,8 @@
 | User #1  | İlber Tatlıcıoğlu  |
 |-----------------|----------------- |
 | Age  | 55|
-| Profile| Works in finance sector. Is CFO of a company. Has 3 kids. Has 1 dog. |
-| Goal | Wants to have someone paint an oil-paint picture of his family |
+| Profile| Works in finance sector. Is CFO of a company. Has 3 kids. Has 1 dog. Is very interested in art such as painting, wood painting, charcoal pencil.     |
+| Goal | Wants to have someone paint an oil-paint canvas of his family and wants to design their houses. |
 
 
 ### User Story 
@@ -52,9 +52,9 @@ As a freelance translator, I can look for jobs suitable for me and bid for them 
 | User #3  |  Mert Çağlar Sezgin|
 |-----------------|----------------- |
 | Age  | 33|
-| Profile| Is a developer. Lives in İzmir  |
-| Experience | Has experience in C++, Java, Python.... |
-|Goal |  ?|
+| Profile | Is a developer in a sofware company. Lives in İzmir. Previously worked in fields such as media, retail, e-commerce, human resources. Is interested in literature and music. Trying to learn Esperanto.  |
+| Experience | has experience in C++, Java, Python, Visual Basic, ASP, PHP |
+|Goal | wants to be a good software developer in this sector and wants to expand his network. Because he works remotely, he thinks that he can take care of the projects in his free time. |
 
 
 ### User Story 
