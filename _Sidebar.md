@@ -18,6 +18,7 @@
 * [Project Requirements](https://github.com/bounswe/bounswe2018group2/wiki/Project-Requirements)
 * [Project Plan](https://github.com/bounswe/bounswe2018group2/wiki/Project-Plan)
 * [User Stories](https://github.com/bounswe/bounswe2018group2/wiki/User-Stories)
+* [User Stories](https://github.com/bounswe/bounswe2018group2/wiki/Mobile-mockups)
 
 ## Resources
 * [Discussion Board](https://github.com/orgs/bounswe/teams/bounswe2018group2)
