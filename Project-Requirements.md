@@ -64,11 +64,11 @@
 
 ### 2. System Requirements
 #### 2.1. Recommendation Mechanism
-  * 2.1.1. There shall be a recommendation mechanism that offers freelancers to clients according to their past job requests. 
-  * 2.1.2. There shall be a recommendation mechanism that offers jobs to freelancers according to their profile. 
+  * 2.1.1. The system shall provide a recommendation mechanism for clients that offers freelancers according to their past job requests. 
+  * 2.1.2. The system shall provide a recommendation mechanism for freelancers that offers jobs according to their profile. 
 
 #### 2.2. Messaging Mechanism
-* 2.2.1. There shall be a messaging mechanism to maintain the communication between freelancers and clients during processes such as payment, asking questions about the status of project.
+* 2.2.1. There shall be a messaging mechanism to maintain the communication between freelancers and clients during processes.
 
 #### 2.3. Complaint Mechanism
 * 2.3.1. There shall be a system to prevent inappropriate use, such as a flagging mechanism.
@@ -79,14 +79,14 @@
 
 
 #### 2.5. Search Mechanism
-* 2.5.1. Users shall be able to search semantically with the help of user-defined tags.
-* 2.5.2. Users shall be able to advanced search in terms of creator, date, topic, budget. 
+* 2.5.1. The system shall provide support for user-defined tags which allow jobs to be filtered based on their field of work.
+* 2.5.2. The system shall contain an advanced search mechanism that lets the user set restraints for creator name, date, topic and budget. 
 
 #### 2.6. Notification Mechanism
-* 2.6.1. When the freelancer makes a bid to the job of the client, the system shall send a notification to client.
-* 2.6.2. When a user recieves a message, the system shall send notification to user.
-* 2.6.3. When the job description is changed by client, the involved freelancer shall get a notificaton.
-* 2.6.4. When the freelancer wins a bidding, the freelancer shall get a notification.
+* 2.6.1. The system shall notify clients when their job has received a new bid.
+* 2.6.2. The system shall notify both types of users when they receive a direct message.
+* 2.6.3. The system shall notify a freelancer when one of their current jobs had its description changed by its client.
+* 2.6.4. The system shall notify a freelancer when they win a bidding.
 
 ## 3. Non-functional Requirements
 #### 3.1 Security
