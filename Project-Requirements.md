@@ -65,17 +65,18 @@
 ### 2. System Requirements
 #### 2.1. Recommendation Mechanism
   * 2.1.1. The system shall provide a recommendation mechanism for clients that offers freelancers according to their past job requests. 
-  * 2.1.2. The system shall provide a recommendation mechanism for freelancers that offers jobs according to their profile. 
+  * 2.1.2. The system shall provide a recommendation mechanism for freelancers that offers jobs according to their profile and their past searches. 
 
 #### 2.2. Messaging Mechanism
 * 2.2.1. There shall be a messaging mechanism to maintain the communication between freelancers and clients during processes.
 
 #### 2.3. Complaint Mechanism
-* 2.3.1. There shall be a system to prevent inappropriate use, such as a flagging mechanism.
+* 2.3.1. There shall be a system to prevent inappropriate use of the site and breaching the code of conduct, such as a flagging mechanism.
 * 2.3.2. There shall be a system for reporting complaints with a check box with possible complaints and an "other" box.
 
 #### 2.4. Bidding Mechanism
 * 2.4.1. Other bids shall be invisible to bidders.
+* 2.4.2. Other bids shall be invisible to guests as well.
 
 
 #### 2.5. Search Mechanism
@@ -109,14 +110,14 @@
 
 * 3.3.1. The system shall respond to requests within 5 seconds to avoid interruptions.
 * 3.3.2. The system should be able to handle at least 250 online users at any time.
-* 3.3.3. The system shall be able to process 70 payment transactions per second
+* 3.3.3. The system shall be able to process 70 payment transactions per second.
 
 #### 3.4. Usability
 
-* 3.4.1. Language of the web site shall be English and Turkish.
+* 3.4.1. The web site shall be fully available in both English and Turkish.
 
 #### 3.5. Availability
 * 3.5.1. The system shall meet or exceed 99% uptime.
 * 3.5.2. Less than 20 seconds shall be needed to restart the system after a failure.
-* 3.5.3. The system shall be able to support chrome browser version 60 and firefox 57("quantum") and upper versions.
+* 3.5.3. The system shall be able to support Chrome browser version 60 and Firefox 57("quantum") and their newer versions.
 * 3.5.4. The system shall have an Android application which should work at Android 6.0 and upper versions.
