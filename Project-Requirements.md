@@ -120,4 +120,4 @@
 * 3.5.1. The system shall meet or exceed 99% uptime.
 * 3.5.2. Less than 20 seconds shall be needed to restart the system after a failure.
 * 3.5.3. The system shall be able to support Chrome browser version 60 and Firefox 57("quantum") and their newer versions.
-* 3.5.4. The system shall have an Android application which should work at Android 6.0 and upper versions.
+* 3.5.4. The system shall have an Android application which should work at Android 6.0 and newer versions.
