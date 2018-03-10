@@ -13,17 +13,17 @@ We keep track of what kind of requirements our project should have in order to a
 We aim to have meetings where every member is present, as we value everyone's opinions when discussing any kind of subject. Of course, this isn't always plausible, so we keep in touch through various other ways of communication.
 We also keep detailed notes of what we have discussed during the meeting.
 
-* [Meeting #1 (07.02.2018)](https://github.com/bounswe/bounswe2018group2/wiki/Meeting-%231---07.02.2018)
-* [Meeting #2 (14.02.2018)](https://github.com/bounswe/bounswe2018group2/wiki/Meeting-%232---14.02.2018)
-* [Meeting #3 (21.02.2018)](https://github.com/bounswe/bounswe2018group2/wiki/Meeting-%233-21.02.2018)
-* [Meeting #4 (24.02.2018)](https://github.com/bounswe/bounswe2018group2/wiki/Meeting-%234-(24.02.2018))
-* [Meeting #5 (25.02.2018)](https://github.com/bounswe/bounswe2018group2/wiki/Meeting-%235-(25.02.2018))
-* [Meeting #6 (28.02.2018)](https://github.com/bounswe/bounswe2018group2/wiki/Meeting-%236-(28.02.2018))
-* [Meeting #7 (07.03.2018)](https://github.com/bounswe/bounswe2018group2/wiki/Meeting-%237--(07.03.2018))
+* [Meeting #1](https://github.com/bounswe/bounswe2018group2/wiki/Meeting-%231---07.02.2018)
+* [Meeting #2](https://github.com/bounswe/bounswe2018group2/wiki/Meeting-%232---14.02.2018)
+* [Meeting #3](https://github.com/bounswe/bounswe2018group2/wiki/Meeting-%233-21.02.2018)
+* [Meeting #4](https://github.com/bounswe/bounswe2018group2/wiki/Meeting-%234-(24.02.2018))
+* [Meeting #5](https://github.com/bounswe/bounswe2018group2/wiki/Meeting-%235-(25.02.2018))
+* [Meeting #6](https://github.com/bounswe/bounswe2018group2/wiki/Meeting-%236-(28.02.2018))
+* [Meeting #7](https://github.com/bounswe/bounswe2018group2/wiki/Meeting-%237--(07.03.2018))
 
 We also have Client Meetings, where we discuss what is and is not acceptable for our project in public meet-ups.
 
-* [Client Meeting #1 (15.02.2018)](https://github.com/bounswe/bounswe2018group2/wiki/Client-Meeting-%231--15.02.2018)
+* [Client Meeting #1](https://github.com/bounswe/bounswe2018group2/wiki/Client-Meeting-%231--15.02.2018)
 
 
 ## Our team members:
