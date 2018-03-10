@@ -1,7 +1,7 @@
 TEAM ALESTA ⚓️ 
 
 # MEETINGS
-## Group Meeting Notes 📖 
+## 📖  Group Meeting Notes
 * [Meeting #1 (07.02.2018)](https://github.com/bounswe/bounswe2018group2/wiki/Meeting-%231---07.02.2018)
 * [Meeting #2 (14.02.2018)](https://github.com/bounswe/bounswe2018group2/wiki/Meeting-%232---14.02.2018)
 * [Meeting #3 (21.02.2018)](https://github.com/bounswe/bounswe2018group2/wiki/Meeting-%233-21.02.2018)
@@ -9,7 +9,7 @@ TEAM ALESTA ⚓️
 * [Meeting #5 (25.02.2018)](https://github.com/bounswe/bounswe2018group2/wiki/Meeting-%235-(25.02.2018))
 * [Meeting #6 (28.02.2018)](https://github.com/bounswe/bounswe2018group2/wiki/Meeting-%236-(28.02.2018))
 * [Meeting #7 (07.03.2018)](https://github.com/bounswe/bounswe2018group2/wiki/Meeting-%237--(07.03.2018))
-## Client Meeting Notes 👨‍🎨
+## 👨‍🎨 Client Meeting Notes 
 * [Client Meeting #1 (15.02.2018)](https://github.com/bounswe/bounswe2018group2/wiki/Client-Meeting-%231--15.02.2018)
 
 # PROJECT
