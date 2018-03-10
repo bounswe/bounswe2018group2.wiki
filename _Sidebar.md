@@ -1,4 +1,4 @@
-TEAM ALESTA
+TEAM ALESTA ⚓️ 
 
 # MEETINGS
 ## Group Meeting Notes 📖 
@@ -28,7 +28,7 @@ TEAM ALESTA
 * [Discussion Board](https://github.com/orgs/bounswe/teams/bounswe2018group2)
 * [Meeting Node Draft](https://github.com/bounswe/bounswe2018group2/wiki/Meeting-Notes-Draft)
 
-# Team Alesta ⚓️ 
+# Members  
 * [Ali Torğutalp](https://github.com/bounswe/bounswe2018group2/wiki/aliturgutalp)
 * [Bartu İnce](https://github.com/bounswe/bounswe2018group2/wiki/Bartu-%C4%B0nce)
 * [Ergün Erdoğmuş](https://github.com/bounswe/bounswe2018group2/wiki/Erg%C3%BCn-Erdo%C4%9Fmu%C5%9F)
