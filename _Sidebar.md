@@ -1,3 +1,4 @@
+#MEETINGS
 ## Group Meeting Notes 📖 
 * [Meeting #1 (07.02.2018)](https://github.com/bounswe/bounswe2018group2/wiki/Meeting-%231---07.02.2018)
 * [Meeting #2 (14.02.2018)](https://github.com/bounswe/bounswe2018group2/wiki/Meeting-%232---14.02.2018)
@@ -9,10 +10,7 @@
 ## Client Meeting Notes 👨‍🎨
 * [Client Meeting #1 (15.02.2018)](https://github.com/bounswe/bounswe2018group2/wiki/Client-Meeting-%231--15.02.2018)
 
-## Homeworks
-* [HW #1](https://github.com/bounswe/bounswe2018group2/wiki/Repo-Research-Page) - Research Cool Github Repos
-
-## Project
+# PROJECT
 * [Description Page](https://github.com/bounswe/bounswe2018group2/wiki/Project-Description)
 * [Communication Plan](https://github.com/bounswe/bounswe2018group2/wiki/Communication-Plan)
 * [Project Requirements](https://github.com/bounswe/bounswe2018group2/wiki/Project-Requirements)
@@ -21,13 +19,14 @@
 * [Mobile Mockups](https://github.com/bounswe/bounswe2018group2/wiki/Mobile-mockups)
 * [Web Mockups](https://github.com/bounswe/bounswe2018group2/wiki/Web-Mockups)
 
-## Resources
+# RESOURCES
 * [Repository Research](https://github.com/bounswe/bounswe2018group2/wiki/Repo-Research-Page) - Research Cool Github Repos
-# Easy Access
-* [Discussion Board](https://github.com/orgs/bounswe/teams/bounswe2018group2)
 * [Contribution Guide](https://github.com/bounswe/bounswe2018group2/wiki/Contribution-Guide-(Draft))
+## Easy Access
+* [Discussion Board](https://github.com/orgs/bounswe/teams/bounswe2018group2)
+* [Meeting Node Draft](https://github.com/bounswe/bounswe2018group2/wiki/Meeting-Notes-Draft)
 
-## Team Alesta ⚓️ 
+# Team Alesta ⚓️ 
 * [Ali Torğutalp](https://github.com/bounswe/bounswe2018group2/wiki/aliturgutalp)
 * [Bartu İnce](https://github.com/bounswe/bounswe2018group2/wiki/Bartu-%C4%B0nce)
 * [Ergün Erdoğmuş](https://github.com/bounswe/bounswe2018group2/wiki/Erg%C3%BCn-Erdo%C4%9Fmu%C5%9F)
