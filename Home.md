@@ -10,7 +10,7 @@ We keep track of what kind of requirements our project should have in order to a
 
 ## Our Meetings:
 
-We aim to have meetings where every member is present, as we value everyone's opinions when discussing any kind of subject. Of course, this isn't always plausible, so we keep in touch through various other ways of communication.
+We aim to have meetings where every member is present, as we value everyone's opinions when discussing any kind of subject. Of course, this isn't always plausible, so we keep in touch through various other ways of [communication](https://github.com/bounswe/bounswe2018group2/wiki/Communication-Plan).
 We also keep detailed notes of what we have discussed during the meeting.
 
 * [Meeting #1](https://github.com/bounswe/bounswe2018group2/wiki/Meeting-%231---07.02.2018)
