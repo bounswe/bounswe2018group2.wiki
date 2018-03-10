@@ -24,7 +24,7 @@ TEAM ALESTA ⚓️
 # Resources
 * [Repository Research](https://github.com/bounswe/bounswe2018group2/wiki/Repo-Research-Page) - Research Cool Github Repos
 * [Contribution Guide](https://github.com/bounswe/bounswe2018group2/wiki/Contribution-Guide-(Draft))
-## Easy Access
+### Easy Access
 * [Discussion Board](https://github.com/orgs/bounswe/teams/bounswe2018group2)
 * [Meeting Node Draft](https://github.com/bounswe/bounswe2018group2/wiki/Meeting-Notes-Draft)
 
