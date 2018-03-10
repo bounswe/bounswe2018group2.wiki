@@ -1,6 +1,6 @@
+TEAM ALESTA
 
-# MEETINGS
-
+#MEETINGS
 ## Group Meeting Notes 📖 
 * [Meeting #1 (07.02.2018)](https://github.com/bounswe/bounswe2018group2/wiki/Meeting-%231---07.02.2018)
 * [Meeting #2 (14.02.2018)](https://github.com/bounswe/bounswe2018group2/wiki/Meeting-%232---14.02.2018)
