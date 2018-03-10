@@ -1,5 +1,5 @@
 
-#MEETINGS
+# MEETINGS
 
 ## Group Meeting Notes 📖 
 * [Meeting #1 (07.02.2018)](https://github.com/bounswe/bounswe2018group2/wiki/Meeting-%231---07.02.2018)
