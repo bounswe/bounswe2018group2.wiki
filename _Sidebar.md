@@ -22,6 +22,8 @@
 * [Web Mockups](https://github.com/bounswe/bounswe2018group2/wiki/Web-Mockups)
 
 ## Resources
+* [Repository Research](https://github.com/bounswe/bounswe2018group2/wiki/Repo-Research-Page) - Research Cool Github Repos
+# Easy Access
 * [Discussion Board](https://github.com/orgs/bounswe/teams/bounswe2018group2)
 * [Contribution Guide](https://github.com/bounswe/bounswe2018group2/wiki/Contribution-Guide-(Draft))
 
