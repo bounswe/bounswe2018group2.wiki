@@ -21,7 +21,7 @@ TEAM ALESTA ⚓️
 * [Mobile Mockups](https://github.com/bounswe/bounswe2018group2/wiki/Mobile-mockups)
 * [Web Mockups](https://github.com/bounswe/bounswe2018group2/wiki/Web-Mockups)
 
-# RESOURCES
+# Resources
 * [Repository Research](https://github.com/bounswe/bounswe2018group2/wiki/Repo-Research-Page) - Research Cool Github Repos
 * [Contribution Guide](https://github.com/bounswe/bounswe2018group2/wiki/Contribution-Guide-(Draft))
 ## Easy Access
