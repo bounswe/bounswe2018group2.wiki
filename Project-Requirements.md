@@ -8,7 +8,7 @@
 
 **Client:** A person or organization using the services of a professional person or company.
 
-**Guest:** An outsider who has not yet registered to the applicaation, with limited accessibility.
+**Guest:** An outsider who has not yet registered to the application, with limited accessibility.
 
 **Job:** A non-specific task that clients offer which can be completed by a freelancer who has provided the highest bid.
 
@@ -18,7 +18,7 @@
 
 **Bidder:** The person who does the bidding.
 
-**Rating:** A star based system that describes how satisfied freelancers were with their clients, and vice versa.,
+**Rating:** A star-based system that describes how satisfied freelancers were with their clients, and vice versa.,
 
 **Flagging:** Reporting misbehaviour of a user.
 
@@ -72,7 +72,7 @@
 
 #### 2.3. Complaint Mechanism
 * 2.3.1. There shall be a system to prevent inappropriate use of the site and breaching the code of conduct, such as a flagging mechanism.
-* 2.3.2. There shall be a system for reporting complaints with a check box with possible complaints and an "other" box.
+* 2.3.2. There shall be a system for reporting complaints with a checkbox with possible complaints and an "other" box.
 
 #### 2.4. Bidding Mechanism
 * 2.4.1. Other bids shall be invisible to bidders.
@@ -90,11 +90,12 @@
 * 2.6.4. The system shall notify a freelancer when they win a bidding.
 
 ## 3. Non-functional Requirements
+
 #### 3.1 Security
     
 * 3.1.1. Users shall register with valid information.    
-* 3.1.2. The system shall support the "Secure Hyper Text Transfer Protocol".
-* 3.1.3. The database that archives user passwords shall be hashed and crypted.        
+* 3.1.2. The system shall support the "Secure HyperText Transfer Protocol".
+* 3.1.3. The database that archives user passwords shall be hashed and encrypted.        
 * 3.1.4. Users shall be forced to have a complex password that is least 8 characters long.    
 * 3.1.5. The system shall have 3D-Secure Payment for payment processes.    
 * 3.1.6. The system shall have a CAPTCHA mechanism to be protected against DDOS attacks.    
@@ -104,7 +105,8 @@
 #### 3.2. Reliability
    
 * 3.2.2. In case of a downtime, the system shall recover in under 48 hours.    
-* 3.2.3. Data shall be backed up regularly to minimize loss of information(partly backups daily and full backups weekly).
+* 3.2.3. Data shall be backed up regularly to minimize loss of information.
+* 3.2.4. The system shall do weekly full backups and daily differential backups.
 
 #### 3.3. Performance
 
@@ -114,10 +116,23 @@
 
 #### 3.4. Usability
 
-* 3.4.1. The web site shall be fully available in both English and Turkish.
+* 3.4.1. The website shall be fully available in both English and Turkish.
 
 #### 3.5. Availability
+
 * 3.5.1. The system shall meet or exceed 99% uptime.
 * 3.5.2. Less than 20 seconds shall be needed to restart the system after a failure.
 * 3.5.3. The system shall be able to support Chrome browser version 60 and Firefox 57("quantum") and their newer versions.
 * 3.5.4. The system shall have an Android application which should work at Android 6.0 and newer versions.
+
+#### 3.6 Annotation
+
+* 3.6.1. The W3C Web Annotation Data Model shall be used to annotate items.
+* 3.6.2 The annotations shall be tested by test team to ensure that they work correctly.
+
+#### 3.7. Flexibility
+
+* 3.7.1. The system shall be designed in a modular manner so that new features could be introduced easily.
+* 3.7.2. The system shall be designed in a readable manner so that modifications can be done easily.
+* 3.7.3. The system shall be designed to add new features easily.
+
