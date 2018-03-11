@@ -33,6 +33,7 @@
  * 1.1.2. Guests shall be able to visit the site's 'about page'
  * 1.1.3. Guests shall be able to see the tutorials and relative materials.
  * 1.1.4. Guests shall be able to see the projects' headline and brief descriptions.
+ * 1.1.5. Guests shall be able to search for specific kinds of projects.
 
 **1.2 Users (who signed up)**
  * 1.2.1. Freelancers
@@ -42,6 +43,8 @@
      * 1.2.1.2.3. Freelancers shall be able to apply(bid) on a project.
      * 1.2.1.2.4. Freelancers shall be able to take charge of a project for the discussed price.
      * 1.2.1.2.5. Freelancers shall be able to drop(sign off) a project.
+     * 1.2.1.2.6. Freelancers shall be able to update their profile page and password.
+     * 1.2.1.2.7. Freelancers shall be able to update their skills and interests.
      
 
    * 1.2.1.2. Communication
@@ -60,6 +63,7 @@
      * 1.2.2.1.4. Clients shall be able to cancel a job when there are no freelancers that have taken the job.
      * 1.2.2.1.5. Clients shall be able to change the description of a job during bidding.
      * 1.2.2.1.6. Clients shall be able to edit a project.
+     * 1.2.2.1.7. Clients shall be able to choose a freelancer based on their bid for a project.
 
 
 ### 2. System Requirements
