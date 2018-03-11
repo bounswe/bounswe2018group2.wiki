@@ -3,13 +3,13 @@
 | User #1  | İlber Tatlıcıoğlu  |
 |-----------------|----------------- |
 | Age  | 55|
-| Profile| Works in finance sector. Is CFO of a company. Has 3 kids. Has 1 dog. Is very interested in art such as painting, wood painting, charcoal pencil.     |
+| Profile| Works in finance sector. Is the CFO of a company. Has three kids and a dog. Is very interested in art such as painting, wood painting, charcoal pencil.     |
 | Goal | Wants to have someone paint an oil-paint canvas of his family and wants to design their houses. |
 
 
 ### User Story 
 
-As a client I can open a job, so that a freelancer artist can paint a picture for me. I can choose someone with expertise in oil painting to be specific. I need this done in a reasonable amount of time.
+As a client I can open a job, so that a freelancer artist can paint a picture for me. I can choose someone with expertise in oil painting to be specific. I need this to be done in a reasonable amount of time.
 
 ### Acceptance Criterias
 
@@ -27,8 +27,8 @@ As a client I can open a job, so that a freelancer artist can paint a picture fo
 |-----------------|----------------- |
 | Age  | 22|
 | Profile| Lives in İstanbul. Is bilingual, mother is French - father is Turkish. Born in France. Is a student in Galatasaray University. Can translate English, Turkish and French both ways.  |
-| Experience | Translated French movies' subtitles to Turkish and English for Netflix |
-|Goal | Wants to make some money through a freelance translating job, so that she can work on her own time instead of having a full time job which intersects with school |
+| Experience | Translated French movies' subtitles to Turkish and English for Netflix. |
+|Goal | Wants to make some money through a freelance translating job, so that she can work on her own time instead of having a full time job which intersects with school. |
 
 ### User Story 
 
@@ -51,13 +51,13 @@ As a freelance translator, I can look for jobs suitable for me and bid for them.
 |-----------------|----------------- |
 | Age  | 33|
 | Profile | Is a developer in a sofware company. Lives in İzmir. Previously worked in fields such as media, retail, e-commerce, human resources. Is interested in literature and music. Trying to learn Esperanto.  |
-| Experience | has experience in C++, Java, Python, Visual Basic, ASP, PHP |
-|Goal | wants to be a good software developer in this sector and wants to expand his network. Because he works remotely, he thinks that he can take care of the projects in his free time. |
+| Experience | Has experience in C++, Java, Python, Visual Basic, ASP, PHP |
+| Goal | Wants to be a good software developer in this sector and wants to expand his network. Because he works remotely, he thinks that he can take care of multiple minor projects in his free time. |
 
 
 ### User Story 
 
-As a freelance developer, I can look for jobs suitable for me and bid for them. 
+As a freelance developer, I can look for jobs suitable for me and bid for them. I can have searching filters that help me choose jobs that do not require me to move.
 
 ### Acceptance Criterias
 
