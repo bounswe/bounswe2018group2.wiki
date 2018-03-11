@@ -39,7 +39,7 @@
  * 1.2.1. Freelancers
    * 1.2.1.1. Jobs
      * 1.2.1.2.1. Freelancers shall set a preference to see the type of the job that they desire most.
-     * 1.2.1.2.2. Freelancers shall see the projects page and detailed description.
+     * 1.2.1.2.2. Freelancers shall see the projects page and detailed description of projects.
      * 1.2.1.2.3. Freelancers shall be able to apply(bid) on a project.
      * 1.2.1.2.4. Freelancers shall be able to take charge of a project for the discussed price.
      * 1.2.1.2.5. Freelancers shall be able to drop(sign off) a project.
@@ -48,10 +48,10 @@
      
 
    * 1.2.1.2. Communication
-     * 1.2.1.3.1. Freelancers and clients shall be able to communicate with each other during the job and after the job is done.
+     * 1.2.1.3.1. Freelancers and clients shall be able to communicate with each other.
 
    * 1.2.1.3. Rating and Comments After the Project
-     * 1.2.1.4.1. Freelancers shall be able to leave a rating and comment about their client, based on their behaviour.
+     * 1.2.1.4.1. Freelancers shall be able to leave a rating and comment about their client.
      * 1.2.1.4.2. The search mechanism shall prioritise freelancers that have received better overall ratings.
 
  * 1.2.2. Clients  
