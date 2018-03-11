@@ -1,2 +1,2 @@
-![Project Plan](https://github.com/bounswe/bounswe2018group2/raw/master/Project%20Plan.png)
-Download Project Libre file from [here](https://github.com/bounswe/bounswe2018group2/blob/master/Project%20Plan.pod)
+![Project Plan](https://github.com/bounswe/bounswe2018group2/blob/master/Project%20Plan/Project%20Plan.png)
+Download Project Libre file from [here](https://github.com/bounswe/bounswe2018group2/raw/master/Project%20Plan/Project%20Plan.pod)
