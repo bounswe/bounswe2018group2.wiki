@@ -1,6 +1,6 @@
 # Scenario 2
 ### İlber Tatlıcıoğlu
-As well as being a good business man, Ilber is a very artistic gentleman at the same time. Together with his wife, they decide to buy tables for their newly purchased houses and to design their houses. He wants to paint and hang himself in his home, but his wife wants to get more professional tables. So when surfing to get a table on the internet they meet with Pickmeup site. They decide to register on the site to find a reliable artist.
+As well as being a good business man, İlber is a very artistic gentleman at the same time. Together with his wife, they decide to buy tables for their newly purchased houses and to design their houses. He wants to paint and hang himself in his home, but his wife wants to get more professional tables. So when surfing to get a table on the internet they meet with Pickmeup site. They decide to register on the site to find a reliable artist.
 
 * **Landing Page**
 1. Before registering on the site he looks at the projects and gets information about the website. Then he registers by creating a new username and password.
