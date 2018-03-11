@@ -9,17 +9,15 @@
 
 ### User Story 
 
-As a client I can open a job, so that a freelancer artist can paint a picture for me. I can choose someone with expertise in oil painting to be specific.
+As a client I can open a job, so that a freelancer artist can paint a picture for me. I can choose someone with expertise in oil painting to be specific. I need this done in a reasonable amount of time.
 
 ### Acceptance Criterias
 
-* portfolio of the freelancer 
+* Sign up, and advertise the job as necessary.
 
-* experience of the freelancer
+* Decide on qualification factors, like payment of the job, the rating of the freelancer etc.
  
-* fee of the freelancer 
-
-* possible delivery time 
+* Put constraints on the job itself, like a time limit.
 
 
 
@@ -28,8 +26,8 @@ As a client I can open a job, so that a freelancer artist can paint a picture fo
 | User #2  |  Éléonore Deren Yıldız |
 |-----------------|----------------- |
 | Age  | 22|
-| Profile| Lives in İstanbul. Is bilingual, mother french - father turkish. Born in France. Is a student in Galatasaray University. Can translate English, Turkish and French both ways.  |
-| Experience | Translated french movies' subtitles to Turkish and English for Netflix |
+| Profile| Lives in İstanbul. Is bilingual, mother is French - father is Turkish. Born in France. Is a student in Galatasaray University. Can translate English, Turkish and French both ways.  |
+| Experience | Translated French movies' subtitles to Turkish and English for Netflix |
 |Goal | Wants to make some money through a freelance translating job, so that she can work on her own time instead of having a full time job which intersects with school |
 
 ### User Story 
@@ -38,13 +36,13 @@ As a freelance translator, I can look for jobs suitable for me and bid for them.
 
 ### Acceptance Criterias
 
-* definition of the job
+* Sign up and decide on job preferences.
 
-* deadline of the job
+* Look for jobs catering to her liking using the search feature.
 
-* fee range of the job
+* Get detailed information about a chosen job, including deadline and payments.
 
-* number of words to be translated
+* Filter out jobs that don't match the requested criteria (word count, time limit, etc.)
 
 
 ## User Profile #3
@@ -63,8 +61,8 @@ As a freelance developer, I can look for jobs suitable for me and bid for them.
 
 ### Acceptance Criterias
 
-* definition of the job
+* Sign up and decide on job preferences.
 
-* deadline of the job
+* Look for jobs catering to his liking using the search feature.
 
-* fee range of the job
+* Get detailed information about a chosen job, including payments. Additionally, get information about the client itself.
