@@ -28,7 +28,7 @@ As well as being a good business man, Ilber is a very artistic gentleman at the 
 ![](https://raw.githubusercontent.com/bounswe/bounswe2018group2/master/images/web_scenario1/1%20submit%20page.png)
 
 
-# Scenario 2
+# Scenario 3
 
 * **Landing Page**
 ![](https://raw.githubusercontent.com/bounswe/bounswe2018group2/master/images/web_scenario2/Landing%20Page.png)
