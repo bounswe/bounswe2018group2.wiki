@@ -1,0 +1,39 @@
+# Use Case \#1: Signing Up
+
+**Actor(s):** Unregistered Users
+
+**Preconditions:** A user without an account visits the website.
+
+**Description:** If a user is not registered, they have very limited access to the site, only being able to view jobs without any further action allowed. This use case allows the user to obtain privileges.
+
+**Steps:**
+   * User will enter the website.
+   * User will fill in the information fields provided in the main page, then click the "Sign Up" button.
+   * User will then be directed to the designated Sign Up page, where they will fill additional information.
+   * User will choose if they want to open a Freelancer or Client account.
+   * The system will check if the user's entered information is valid, and will send a confirmation e-mail accordingly.
+   * User will click on the confirmation link inside the e-mail.
+   * User will successfully be registered.
+
+**Postconditions:**
+   * The user will now have an account, with privileges depending on the type they chose.
+   * They will now have the ability to log in.
+
+# Use Case \#2: Posting a Job
+
+**Actor(s):** Client Users
+
+**Preconditions:** The user must be logged in on a Client account.
+
+**Description:** Client accounts possess the ability to post new jobs on the website.
+
+**Steps:**
+   * User will enter the website.
+   * User will log in if they aren't logged in from a previous session already.
+   * User will press the "Start a Project" button on their profile page.
+   * User will fill in the necessary information, including the job name, job description, and the payment method. 
+   * User will add tags that are related to the job, to ensure it's noticed within the system.
+   * User will go through with the payment.
+
+**Postconditions:**
+   * The user will now have created a job that is listed within the site.
