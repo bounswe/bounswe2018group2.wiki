@@ -37,3 +37,22 @@
 
 **Postconditions:**
    * The user will now have created a job that is listed within the site.
+
+# Use Case \#3: Searching for a Job
+
+**Actor(s):** Freelancer Users
+
+**Preconditions:** The user must be logged in on a Freelancer account.
+
+**Description:** Freelancer accounts are able to search for jobs according to keywords and tags they've decided on.
+
+**Steps:**
+   * User will enter the website.
+   * User will log in if they aren't logged in from a previous session already.
+   * User will be directed to the main page, where the search bar is located.
+   * User will type their desired keywords in the search bar, or alternatively, they will press "Advanced Search".
+   * If the user has pressed "Advanced Search", they will filter jobs based on tags, dates, and payment.
+   * User will press the "Search" button.
+
+**Postconditions:**
+   * The user will have access to jobs that are filtered to their liking.
