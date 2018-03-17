@@ -40,11 +40,11 @@
 
 # Use Case \#3: Searching for a Job
 
-**Actor(s):** Freelancer Users
+**Actor(s):** Users
 
-**Preconditions:** The user must be logged in on a Freelancer account.
+**Preconditions:** The user must be on the website.
 
-**Description:** Freelancer accounts are able to search for jobs according to keywords and tags they've decided on.
+**Description:** Users are able to search for jobs according to keywords and tags they've decided on.
 
 **Steps:**
    * User will enter the website.
@@ -56,3 +56,21 @@
 
 **Postconditions:**
    * The user will have access to jobs that are filtered to their liking.
+
+# Use Case \#4: Bidding on a Job
+
+**Actor(s):** Freelancer Users
+
+**Preconditions:** The user must be logged in on a Freelancer account.
+
+**Description:** Freelancer accounts are able to bid on jobs they're interested in.
+
+**Steps:**
+   * User will enter the website.
+   * User will log in if they aren't logged in from a previous session already.
+   * User will click on a job they find, either via the main page, the search function or a direct link.
+   * User will press the "Bid" button located on the job description page.
+   * User will enter the amount they want to bid on the job, and press "Accept".
+
+**Postconditions:**
+   * The user will have bid on a job by a specific amount, qualifying them to be selected by the client.
