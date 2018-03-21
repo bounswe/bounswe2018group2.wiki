@@ -29,7 +29,7 @@ TEAM ALESTA ⚓️
 * [Contribution Guide](https://github.com/bounswe/bounswe2018group2/wiki/Contribution-Guide-(Draft))
 ### Easy Access
 * [Discussion Board](https://github.com/orgs/bounswe/teams/bounswe2018group2)
-* [Meeting Node Draft](https://github.com/bounswe/bounswe2018group2/wiki/Meeting-Notes-Draft)
+* [Meeting Note Draft](https://github.com/bounswe/bounswe2018group2/wiki/Meeting-Notes-Draft)
 
 # Members  
 * [Ali Torğutalp](https://github.com/bounswe/bounswe2018group2/wiki/aliturgutalp)
