@@ -2,7 +2,7 @@
 * 
 
 ### Time and Location
-* Computer Engineering Lounge @(6.00PM), (21/03/2018) 
+* Computer Engineering Lounge @(6.00PM), (22/03/2018) 
 
 ## Agenda items
 * Discuss on building upon the Use Cases.
