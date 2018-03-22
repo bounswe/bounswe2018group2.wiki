@@ -20,4 +20,6 @@
 4) Expanded and finalised the Use Cases.
 
 ## Assignments
-TBD
+| Assignee  | Assignment |  Deadline |
+| ------------- | ------------- | -------------|
+| Everyone | work on sequence diagrams  | 26/03/2018; 09:59 |
