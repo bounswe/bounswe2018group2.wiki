@@ -74,3 +74,39 @@
 
 **Postconditions:**
    * The user will have bid on a job by a specific amount, qualifying them to be selected by the client.
+
+# Use Case \#5: Messaging a user
+
+**Actor(s):** Users
+
+**Preconditions:** The user must be on the website.
+
+**Description:** Users are able to communicate with each other via instant messaging.
+
+**Steps:**
+   * User will enter the website.
+   * User will log in if they aren't logged in from a previous session already.
+   * User will either click on the "Send Message" button located in the profile of the desired recipent, or press the "Send Message" button located in the job description, if both sides partake in the same job.
+   * User will type the message they wish to deliver.
+   * User will send the message, which will be put into the recipent's inbox, where they can read it anytime. They will also be sent a notification.
+
+**Postconditions:**
+   * The user will have sent a message to the person they wish to communicate with.
+
+# Use Case \#6: Reporting a user
+
+**Actor(s):** Users
+
+**Preconditions:** The user must be on the website.
+
+**Description:** Users are able to report other users for misdemeanor.
+
+**Steps:**
+   * User will enter the website.
+   * User will log in if they aren't logged in from a previous session already.
+   * User will click on the "Report User" button located on the other side's profile page.
+   * User will select a reason for the report (Or choose "Other") , along with a short explanation, which is obligatory to fill if "Other" was chosen.
+   * User will send the report which will be checked by the admins on the site.
+
+**Postconditions:**
+   * The user will have reported someone who has broken the rules of the site.
