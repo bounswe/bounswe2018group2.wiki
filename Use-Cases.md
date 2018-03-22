@@ -110,3 +110,42 @@
 
 **Postconditions:**
    * The user will have reported someone who has broken the rules of the site.
+
+# Use Case \#7: Rating a user
+
+**Actor(s):** Users
+
+**Preconditions:** The user must have finished a job transaction.
+
+**Description:** Users are able to rate the other side after a job is finished.
+
+**Steps:**
+   * User will enter the website.
+   * User will log in if they aren't logged in from a previous session already.
+   * User will click on the job that was recently completed.
+   * User will give a rating for the other side, based on various factors.
+   * User will provide comments if they wish to do so.
+   * User will press the "Rate User" button.
+
+**Postconditions:**
+   * The user will have rated the person or company they have recently worked with.
+
+# Use Case \#8: Forcefully deleting a user from the database
+
+**Actor(s):** Admin Users
+
+**Preconditions:** The user must have admin privileges on the website. The account to delete has numerous reports under its name.
+
+**Description:** Admin users are able to remove misbehaving accounts from the website if necessary.
+
+**Steps:**
+   * User will enter the website.
+   * User will log in if they aren't logged in from a previous session already.
+   * User will either click on the Admin Panel to see which accounts have recently received valid reports, or directly enter the profile of the account they wish to delete.
+   * User will click on the profile of the account that was reported multiple times.
+   * User will press the "Edit Profile" button located in the account, visible only to the account owner and admins.
+   * User will press the "Delete Account" button.
+   * User will confirm their action after multiple confirmations.
+
+**Postconditions:**
+   * The admin user will have removed a user from the website.
