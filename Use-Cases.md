@@ -29,7 +29,6 @@
 
 **Steps:**
    * User will enter the website.
-   * User will log in if they aren't logged in from a previous session already.
    * User will press the "Start a Project" button on their profile page.
    * User will fill in the necessary information, including the job name, job description, and the payment method. 
    * User will add tags that are related to the job, to ensure it's noticed within the system.
@@ -84,8 +83,6 @@
 **Description:** Users are able to communicate with each other via instant messaging.
 
 **Steps:**
-   * User will enter the website.
-   * User will log in if they aren't logged in from a previous session already.
    * User will either click on the "Send Message" button located in the profile of the desired recipent, or press the "Send Message" button located in the job description, if both sides partake in the same job.
    * User will type the message they wish to deliver.
    * User will send the message, which will be put into the recipent's inbox, where they can read it anytime. They will also be sent a notification.
@@ -97,7 +94,7 @@
 
 **Actor(s):** Users
 
-**Preconditions:** The user must be on the website.
+**Preconditions:** The user must be logged in website.
 
 **Description:** Users are able to report other users for misdemeanor.
 
