@@ -17,3 +17,7 @@
 # Use Case #6 : Reporting a User
 
 ![](https://raw.githubusercontent.com/bounswe/bounswe2018group2/master/images/sequence_diags/SeqDiag_6.png)
+
+# Use Case #8 : Banning a User
+
+![](https://raw.githubusercontent.com/bounswe/bounswe2018group2/master/images/sequence_diags/SeqDiag_8.png)
