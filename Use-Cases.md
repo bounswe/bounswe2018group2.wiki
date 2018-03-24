@@ -127,7 +127,7 @@
 **Postconditions:**
    * The user will have rated the person or company they have recently worked with.
 
-# Use Case \#8: Forcefully deleting a user from the database
+# Use Case \#8: Banning a user
 
 **Actor(s):** Admin Users
 
