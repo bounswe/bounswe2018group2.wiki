@@ -23,6 +23,7 @@ TEAM ALESTA ⚓️
 * [Mobile Mockups](https://github.com/bounswe/bounswe2018group2/wiki/Mobile-mockups)
 * [Web Mockups](https://github.com/bounswe/bounswe2018group2/wiki/Web-Mockups)
 * [Use Cases](https://github.com/bounswe/bounswe2018group2/wiki/Use-Cases)
+* [Sequence Diagrams](https://github.com/bounswe/bounswe2018group2/wiki/Sequence-Diagrams)
 
 # Resources
 * [Repository Research](https://github.com/bounswe/bounswe2018group2/wiki/Repo-Research-Page) - Research Cool Github Repos
