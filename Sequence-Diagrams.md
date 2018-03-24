@@ -9,3 +9,7 @@
 # Use Case #4 : Bidding on a Job
 
 ![](https://raw.githubusercontent.com/bounswe/bounswe2018group2/master/images/sequence_diags/SeqDiag_4.png)
+
+# Use Case #5 : Messaging a User
+
+![](https://raw.githubusercontent.com/bounswe/bounswe2018group2/master/images/sequence_diags/SeqDiag_5.png)
