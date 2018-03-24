@@ -13,3 +13,7 @@
 # Use Case #5 : Messaging a User
 
 ![](https://raw.githubusercontent.com/bounswe/bounswe2018group2/master/images/sequence_diags/SeqDiag_5.png)
+
+# Use Case #6 : Reporting a User
+
+![](https://raw.githubusercontent.com/bounswe/bounswe2018group2/master/images/sequence_diags/SeqDiag_6.png)
