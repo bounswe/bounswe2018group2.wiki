@@ -10,6 +10,9 @@ We keep track of what kind of requirements our project should have in order to a
 
 When we think of our project, we also consider what kind of [personas](https://github.com/bounswe/bounswe2018group2/wiki/User-Stories) will use our product, we construct possible use cases and design our [web mockups](https://github.com/bounswe/bounswe2018group2/wiki/Web-Mockups) and [mobile mockups](https://github.com/bounswe/bounswe2018group2/wiki/Mobile-mockups) accordingy. 
 
+On the technical side of the design, we have started working on a solution model and created a [class diagram](https://github.com/bounswe/bounswe2018group2/wiki/Class-Diagram) and [sequence diagrams](https://github.com/bounswe/bounswe2018group2/wiki/Sequence-Diagrams)ç
+
+
 ## Our Meetings:
 
 We aim to have meetings where every member is present, as we value everyone's opinions when discussing any kind of subject. Of course, this isn't always plausible, so we keep in touch through various other [ways of communication](https://github.com/bounswe/bounswe2018group2/wiki/Communication-Plan).
