@@ -18,6 +18,10 @@
 
 ![](https://raw.githubusercontent.com/bounswe/bounswe2018group2/master/images/sequence_diags/SeqDiag_6.png)
 
+# Use Case #7 : Rating a User
+
+![](https://raw.githubusercontent.com/bounswe/bounswe2018group2/master/images/sequence_diags/SeqDiag_7.png)
+
 # Use Case #8 : Banning a User
 
 ![](https://raw.githubusercontent.com/bounswe/bounswe2018group2/master/images/sequence_diags/SeqDiag_8.png)
