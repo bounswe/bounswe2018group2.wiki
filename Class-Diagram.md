@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/bounswe/bounswe2018group2/master/images/sequence_diags/Class_diag.png)
