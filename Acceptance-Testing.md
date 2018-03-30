@@ -45,6 +45,27 @@
 **Postconditions**
 * The user will have created a new job that is viewable within the system.
 
+### Acceptance Test 3: Searching for a Job
+**Executed By** Registered User
+
+**Short Description** Test the job searching algorithm of the website.
+
+**Preconditions:** 
+* The user is logged in.
+* User is in the main page.
+
+| Step  | Action |  Expected System Response | Pass/Fail | Comment |
+| ------------- | ------------- | -------------| -------------| -------------|
+| 1a | User types their keywords in the "Search" field | The website returns results based on the keywords listed in the search | - | - |
+| 1b | User presses the "Advanced Search" button | The Advanced Search page is loaded | - | - |
+| 2b | User chooses options as necessary, including price range and rating | The "Search" button becomes usable | - | - |
+| 3b | User adds tags they wish to search from | Tags are gathered from the DB, and added if they exist | - | - |
+| 4 | The user presses the "Search" button | The system uses the filters to find the optimal jobs, and present them to the user | - | - |
+| 5 | Check post condition | - | - | - |
+
+**Postconditions**
+* The user will have searched jobs according to their liking.
+
 ### Acceptance Test 4: Bidding on a Job
 **Executed By** Freelancer User
 
