@@ -11,12 +11,13 @@
 
 | Step  | Action |  Expected System Response | Pass/Fail | Comment |
 | ------------- | ------------- | -------------| -------------| -------------|
-| 1 | User will fill in the sign up fields in the main page | The "Sign Up" button becomes usable | - | - |
-| 2a | The user chooses to open a Freelancer Account | The CV submission field is activated | - | - |
-| 2b | The user chooses to open a Client Account | The CV submission field is removed if it was activated | - | - |
-| 3 | User clicks on the "Submit" button after filling all the information | The information is checked for validity. If it's valid, a confirmation e-mail is sent. Otherwise, the page refreshes with the incorrect fields highlighted. | - | - |
-| 4 | User clicks on the confirmation link in the sent e-mail. | The user is saved in the DB. | - | - |
-| 5 | Check post condition | - | - | - |
+| 1 | User fills in the sign up fields in the main page | The "Sign Up" button becomes usable | - | - |
+| 2 | User presses the "Sign Up" button | The full sign up page is loaded | - | - |
+| 3a | The user chooses to open a Freelancer Account | The CV submission field is activated | - | - |
+| 3b | The user chooses to open a Client Account | The CV submission field is removed if it was activated | - | - |
+| 4 | User clicks on the "Submit" button after filling all the information | The information is checked for validity. If it's valid, a confirmation e-mail is sent. Otherwise, the page refreshes with the incorrect fields highlighted. | - | - |
+| 5 | User clicks on the confirmation link in the sent e-mail. | The user is saved in the DB. | - | - |
+| 6 | Check post condition | - | - | - |
 
 **Postconditions**
 * The user will have successfully obtained an account on the website.
