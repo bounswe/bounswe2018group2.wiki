@@ -15,12 +15,35 @@
 | 2 | User presses the "Sign Up" button | The full sign up page is loaded | - | - |
 | 3a | The user chooses to open a Freelancer Account | The CV submission field is activated | - | - |
 | 3b | The user chooses to open a Client Account | The CV submission field is removed if it was activated | - | - |
-| 4 | User clicks on the "Submit" button after filling all the information | The information is checked for validity. If it's valid, a confirmation e-mail is sent. Otherwise, the page refreshes with the incorrect fields highlighted. | - | - |
-| 5 | User clicks on the confirmation link in the sent e-mail. | The user is saved in the DB. | - | - |
+| 4 | User clicks on the "Submit" button after filling all the information | The information is checked for validity. If it's valid, a confirmation e-mail is sent. Otherwise, the page refreshes with the incorrect fields highlighted | - | - |
+| 5 | User clicks on the confirmation link in the sent e-mail | The user is saved in the DB. | - | - |
 | 6 | Check post condition | - | - | - |
 
 **Postconditions**
 * The user will have successfully obtained an account on the website.
+
+### Acceptance Test 2: Posting a Job
+**Executed By** Client User
+
+**Short Description** Test the job creation system of the website.
+
+**Preconditions:** 
+* The user has a client account.
+* User is in their profile page.
+
+| Step  | Action |  Expected System Response | Pass/Fail | Comment |
+| ------------- | ------------- | -------------| -------------| -------------|
+| 1 | User presses the "Start a Project" button | A new window pop-up loads, that requires the client to input information | - | - |
+| 2 | User fills in the necessary fields | The "Payment Method" becomes available | - | - |
+| 3 | User chooses the "Payment Method" option | The system loads different payment methods, and the pre-saved credit card number if the user already has one | - | - |
+| 4a | The user chooses a payment method and has a credit card | The "Pay" button becomes usable | - | - |
+| 4b | The user chooses a payment method and does NOT have a credit card | Fields for the credit card information become available, the "Pay" button becomes usable after the fields are filled. | - | - |
+| 5 | User optionally adds tags that are relevant to the job | The job is updated to match certain tags in the search system | - | - |
+| 6 | The "Pay" button is processed | The payment is processed, and the job is added to the DB alongside the website | - | - |
+| 7 | Check post condition | - | - | - |
+
+**Postconditions**
+* The user will have created a new job that is viewable within the system.
 
 ### Acceptance Test 4: Bidding on a Job
 **Executed By** Freelancer User
@@ -35,7 +58,7 @@
 | ------------- | ------------- | -------------| -------------| -------------|
 | 1 | User will press the "Bid" button | Displays a form in a popup that takes bidding value and comment | - | - |
 | 2 | Enters the numeric bid amount and currency, writes a comment | Submit button gets activated | - | - |
-| 3 | User clicks on the submit button or presses enter | The newly created bid is added to bids list in job detail page with a waiting icon. After the bid is saved on the db; the waiting icon disappears | - | - |
+| 3 | User clicks on the submit button or presses Enter | The newly created bid is added to bids list in job detail page with a waiting icon. After the bid is saved on the db; the waiting icon disappears | - | - |
 | 4 | Check post condition | - | - | - |
 
 **Postconditions**
