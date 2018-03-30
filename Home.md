@@ -27,6 +27,7 @@ We also keep detailed notes of what we have discussed during the meeting.
 * [Meeting #7](https://github.com/bounswe/bounswe2018group2/wiki/Meeting-%237--(07.03.2018))
 * [Meeting #8](https://github.com/bounswe/bounswe2018group2/wiki/Meeting-%238-(14.03.2018))
 * [Meeting #9](https://github.com/bounswe/bounswe2018group2/wiki/Meeting-%239-(22.03.2018))
+* [Meeting #10](https://github.com/bounswe/bounswe2018group2/wiki/Meeting-%2310-(28.03.2018))
 
 We also have Client Meetings, where we discuss what is and is not acceptable for our project in public meet-ups.
 
