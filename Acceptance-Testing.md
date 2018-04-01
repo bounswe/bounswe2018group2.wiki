@@ -85,6 +85,28 @@
 **Postconditions**
 * The user will have a bid on a job by a specific amount and currency.
 
+### Acceptance Test 7: Rating a user
+**Executed By** Registered Users
+
+**Short Description** Test the rating the other side after a job is finished.  
+
+**Preconditions:** 
+* The user must not have an account on the website.
+* User is on the landing page.
+* The user must be logged into the system.
+
+| Step  | Action |  Expected System Response | Pass/Fail | Comment |
+| ------------- | ------------- | -------------| -------------| -------------|
+| 1 | The user clicks on the job that was recently completed | The job page is loaded  | - | - |
+| 2 | User presses the "Rate User" button | The rating page is loaded, Rating-form appears| - | - |
+| 3 | The user fills the rating-form    | The submit field of the rating-form is activated | - | - |
+| 4 | The user clicks on the "Submit" button after filling all the information| The form is checked for necessary information. If It's valid.The confirmation of the rating is returned as a response. Otherwise, the page refreshes with incorrect or missing part highlighted | - | - |
+| 5 | User clicks on "OK" button of the pop-up window for confirmation | The rating of the other side is saved into the DB. | - | - |
+| 6 | Check post condition | - | - | - |
+
+**Postconditions**
+* The user will have successfully rated the corresponding user that is the other side of the job on the system.
+
 
 ### Acceptance Test 8: Banning a User
 **Executed By** Admin user
