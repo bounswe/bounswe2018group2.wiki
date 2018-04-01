@@ -103,7 +103,7 @@
 | 4 | Check post condition | - | - | - |
 
 **Postconditions**
-* .
+* The user will have sent a message to the person they wish to communicate with.
 
 ### Acceptance Test 7: Rating a user
 **Executed By** Registered Users
