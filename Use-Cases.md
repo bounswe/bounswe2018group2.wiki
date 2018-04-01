@@ -78,7 +78,7 @@
 
 **Actor(s):** Users
 
-**Preconditions:** The user must be logged in website.
+**Preconditions:** The user must be logged in to the website.
 
 **Description:** Users are able to communicate with each other via instant messaging.
 
