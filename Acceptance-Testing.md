@@ -90,6 +90,7 @@
 **Executed By** Admin user
 
 **Short Description** Test the banning misbehaving accounts
+
 **Preconditions:** 
 * The user must have admin privileges on the website. 
 * The account to delete has numerous reports under its name.
