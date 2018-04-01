@@ -33,7 +33,11 @@
 | Assignee  | Assignment |  Deadline |
 | ------------- | ------------- | -------------|
 | Ergün | Split acceptance testing tasks | 28.03.2018 23.00 |
+| Ali | Create 8th user case's acceptance test | 30.03.2018 23.00 |
 | Zeki | Create 7th user case's acceptance test | 30.03.2018 23.00 |
+| Ergün | Create 6th user case's acceptance test | 30.03.2018 23.00 |
+| Nilsu | Create 5th user case's acceptance test | 30.03.2018 23.00 |
+| Bartu | Create 1, 2, 3, 4th user cases' acceptance test | 30.03.2018 23.00 |
 
 ## Additional Resources
 ### Example acceptance test and the template
