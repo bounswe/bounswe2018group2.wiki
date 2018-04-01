@@ -101,5 +101,6 @@
 | 3 | Admin user clicks on the profile of the reported account | The profile page loads and admin displays the details of the profile on the page | - | - |
 | 4 | Admin user presses the "Edit Profile" button | The button is visible only to the account owner and admins. | - | - |
 | 5 | Admin user presses the "Delete Account" button | The delete button becomes usable and the account is deleted from the database | - | - |
+
 **Postconditions**
 * The admin user will have removed a user from the website.
