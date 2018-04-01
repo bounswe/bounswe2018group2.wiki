@@ -85,6 +85,26 @@
 **Postconditions**
 * The user will have a bid on a job by a specific amount and currency.
 
+### Acceptance Test 5: Messaging a user
+**Executed By** Registered Users
+
+**Short Description** Users are able to communicate with each other via instant messaging.  
+
+**Preconditions:** 
+* The user must be logged in to the website.
+* a. The user must be in the profile of the desired message recipent 
+ b. The user must be in the job description page.
+
+| Step  | Action |  Expected System Response | Pass/Fail | Comment |
+| ------------- | ------------- | -------------| -------------| -------------|
+| 1 | User clicks on the "Send Message" button | A pop-up for writing the message shows up | - | - |
+| 2 | User types the message they wish to deliver. | Submit button gets activated | - | - |
+| 3 | User clicks on the submit button or presses Enter | Message shows up in the recipent's inbox and receiver gets a notification | - | - |
+| 4 | Check post condition | - | - | - |
+
+**Postconditions**
+* .
+
 ### Acceptance Test 7: Rating a user
 **Executed By** Registered Users
 
