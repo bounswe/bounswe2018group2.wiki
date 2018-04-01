@@ -84,3 +84,22 @@
 
 **Postconditions**
 * The user will have a bid on a job by a specific amount and currency.
+
+
+### Acceptance Test 8: Banning a User
+**Executed By** Admin user
+
+**Short Description** Test the banning misbehaving accounts
+**Preconditions:** 
+* The user must have admin privileges on the website. 
+* The account to delete has numerous reports under its name.
+
+| Step  | Action |  Expected System Response | Pass/Fail | Comment |
+| ------------- | ------------- | -------------| -------------| -------------|
+| 1 | Admin user fills in the sign up fields in the main page | The sign up button becomes usable | - | - |
+| 2 | Admin user clicks on the Admin Panel | Admin Panel displays the accounts that are received invalid reports | - | - |
+| 3 | Admin user clicks on the profile of the reported account | The profile page loads and admin displays the details of the profile on the page | - | - |
+| 4 | Admin user presses the "Edit Profile" button | The button is visible only to the account owner and admins. | - | - |
+| 5 | Admin user presses the "Delete Account" button | The delete button becomes usable and the account is deleted from the database | - | - |
+**Postconditions**
+* The admin user will have removed a user from the website.
