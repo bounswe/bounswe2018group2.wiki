@@ -30,6 +30,7 @@ TEAM ALESTA ⚓️
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2018group2/wiki/Sequence-Diagrams)
 
 # Resources
+* [Tweety](https://github.com/bounswe/bounswe2018group2/wiki/Practice-App) - Practice App
 * [Repository Research](https://github.com/bounswe/bounswe2018group2/wiki/Repo-Research-Page) - Research Cool Github Repos
 * [Contribution Guide](https://github.com/bounswe/bounswe2018group2/wiki/Contribution-Guide-(Draft))
 ### Easy Access
