@@ -1,7 +1,5 @@
 Heyy! I'm Ergun, from Istanbul! I've been studying Computer Engineering at [Bogazici University](http://www.boun.edu.tr/) and currently I'm a software developer at [Zeplin](https://zeplin.io/).
 ### Miscellaneous
-In addition to those boring stuff I have talked above,
-
 * I have always tried to contribute to open source projects but couldn't find time to maintain one 😔
 * I love playing guitar, piano and everything about music.
 * I have two beautiful cats and two energetic dogs in my hometown.
