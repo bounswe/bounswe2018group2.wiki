@@ -76,7 +76,7 @@
 * 2.2.1. There shall be a messaging mechanism to maintain the communication between freelancers and clients during processes.
 
 #### 2.3. Complaint Mechanism
-* 2.3.1. There shall be a system to prevent misbehaviour.
+* 2.3.1. There shall be a flagging system to notify administrators of misbehaviour.
 * 2.3.2. There shall be a system for reporting complaints with a checkbox with possible complaints and an "other" box.
 
 #### 2.4. Bidding Mechanism
