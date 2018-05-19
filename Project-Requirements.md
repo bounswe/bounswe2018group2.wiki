@@ -64,7 +64,8 @@
      * 1.2.2.1.5. Clients shall be able to change the description of a job during bidding.
      * 1.2.2.1.6. Clients shall be able to edit a project.
      * 1.2.2.1.7. Clients shall be able to choose a freelancer based on their bid for a project.
-
+ * 1.2.3. All Users
+   * 1.2.3.1. Users shall be able to flag inapproriate use of the site and breaching the code of conduct.
 
 ### 2. System Requirements
 #### 2.1. Recommendation Mechanism
@@ -75,7 +76,7 @@
 * 2.2.1. There shall be a messaging mechanism to maintain the communication between freelancers and clients during processes.
 
 #### 2.3. Complaint Mechanism
-* 2.3.1. There shall be a system to prevent inappropriate use of the site and breaching the code of conduct, such as a flagging mechanism.
+* 2.3.1. There shall be a system to prevent misbehaviour.
 * 2.3.2. There shall be a system for reporting complaints with a checkbox with possible complaints and an "other" box.
 
 #### 2.4. Bidding Mechanism
