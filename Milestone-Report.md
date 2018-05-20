@@ -1,8 +1,45 @@
-=====To Be Continued=====>
+## Executive Summary (Summary of project status and any changes that are planned for moving forward)
 
-# Requirements
+Our project was about creating a freelancer platform, basically it is an online platform where employers and freelancers can be connected.
 
-## Glossary 
+So far in this semester, we planned the project for the next semester and consistently made changes on the details of the project. We've identified our functional and non functional requirements; and after several revisions we finalized our first version. Although these requirements are adequate for our project; they may be subject to change because of the client meetings, development process and external software dependencies.
+
+We've created initial version of mockups; and those mockups will be a guide to our design process.
+
+We've created use cases, user stories and acceptance tests to see that our requirements will match with our features.
+
+####  Changes that are planned
+* Requirements document will always be up to date with our development process.
+* Mockups will be created before each UI design. 
+
+## List and status of deliverables
+
+## Evaluation of the status of deliverables and its impact on plan
+
+## A summary of coding work done by each team member (In tabular format)
+
+## Software development infrastructure: Your API assignment (from development to deployment).
+
+## Tools
+Evaluation of tools and managing the project. This is a lessons learned from the project development decisions made so far. Tools are for planning, IDE, frameworks, and everything. The management is the process used by the team, including how the tools are being effectively utilized. If there are some aspects that are not working out, what kind of changes are planned.
+
+__Tools__
+* NinjaMocks
+* Draw.io
+* ProjectLibre
+* Discord
+* Github
+* Sublime Text
+
+__Management__
+* Issues
+* Pull Request
+* Meetings
+* Online communication
+
+## Requirements
+
+### Glossary 
 
 **User:** A person who can interact with the website in any shape or form.
 
@@ -28,8 +65,8 @@
 
 **3D-Secure:** A security protocol to prevent fraud in transactions with credit and debit cards online.
 
-## Functional Requirements
-### 1. User Requirements
+### Functional Requirements
+#### 1. User Requirements
 **1.1 Guests**
  * 1.1.1. Guests shall be able to sign-up anytime.
  * 1.1.2. Guests shall be able to visit the site's 'about page'
