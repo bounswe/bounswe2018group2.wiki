@@ -8,12 +8,80 @@ We've created initial version of mockups; and those mockups will be a guide to o
 
 We've created use cases, user stories and acceptance tests to see that our requirements will match with our features.
 
-####  Changes that are planned
+###  Changes that are planned
 * Requirements document will always be up to date with our development process.
 * Mockups will be created before each UI design. 
 
-## List and status of deliverables
+### List and status of deliverables
+## 1. Initial Requirements and Project Planning
 
+  **1.1. Requirements (DONE)**
+
+   * The requirements of the project are determined according to our project's feature that the project should include. 
+ After the composition of the first version, the requirements face some changes according to the feedbacks. Also, the 
+ similar projects are compared with our project and we revise the requirements. Finally, the requirements reach the final 
+ version and it is completed.
+
+  **1.2. Project Planning (DONE)**
+
+  * By preparing the project plan, We determine the outline of the plan firstly. Then, we used the Project Libre to create 
+  a High Level Project Plan. The plan includes our tasks on Cmpe 352 Course and some future planning about Cmpe 451.
+
+### 2. UI Design
+
+**2.1. User Stories(DONE)**
+
+- When we prepare User Stories, we determined a target group. That is, who is expected to use our platform. The client and freelancer stories are indicated. We prepared three User Stories.
+
+**2.2. Web Mockups(DONE)**
+
+- When we prepare mockups, we make advantage of the NinjaMock website.  Our web mockups includes Landing Page, Sign Up Page, Profile Page, Project Page and Submit Page. Also, we show the web mockups on a User Story that includes Job Description Page, Advanced Search page, Results page. Finally, we completed the web mockups.
+
+**2.3. Mobile Mockups (DONE)**
+
+- Mobile mockups are prepared in a similar way with the web mockups. We redesigned and converted  the above mentioned pages in the web mockups. Finally, we completed our mobile mockups.
+
+### 3. High Level Design of the System
+
+**3.1. Class Diagram (DONE)**
+
+- This diagram indicate that how  the class and objects in the projects are related or connected each other. That is, some class extend a higher class or may have parent-child relationship. Also,we show  how many fields the classes have and what kind of field the project include. With the class diagram, we have shown easily their relationship. Finally, we completed the class diagram and attached it to the report.
+
+**3.2. Sequence Diagram (DONE)**
+
+- We prepare sequence diagrams for each scenario that could be performed in our project. These are Sign Up, Search for a Job, Bidding on a job, Messaging a User, Reporting a User, Rating a User, Banning a User. In this diagram, we have shown the operations, function and system state(UI, Server side, Database operation) when a user visits and does something. Finally, we completed the sequence diagram and attached it to the report.
+
+**3.3. Acceptance Testing (IN PROGRESS)**
+
+- We design the acceptance test according to  Sequence diagrams. We prepared an acceptance test for each sequence diagram. However, we have not used on the project yet. We can count it in progress.
+
+### 4. API Implementation (DONE)
+
+- We implemented an API which is about haunting 5 most currently popular tweets with a given topic and sharing it at your account. We used Python ,Flask Framework and Twitter API. The API source code is attached to our Github repo.
+
+### 5. Implementation (FUTURE)
+
+- We have not started the implementation of the project. However, we separate it as follows and we will finish in the next semester.
+
+**5.1. Database**
+
+**5.2. Server side**
+
+**5.3. Mobile**
+
+**5.4. Web**
+
+### 6. Testing (FUTURE)
+
+- After the implementation has been finished, we will begin testing in following tests
+
+**6.1. Integration testing**
+
+**6.2. End to end testing**
+
+**6.3. Smoke testing**
+
+**6.4. Security testing**
 ## Evaluation of the status of deliverables and its impact on plan
 
 ## A summary of coding work done by each team member (In tabular format)
