@@ -143,11 +143,112 @@
 * 3.7.2. The system shall be designed in a readable manner so that modifications can be done easily.
 * 3.7.3. The system shall be designed to add new features easily.
 
+***
+
 # Mockups
+## Web Mockups
+### Scenario 1 : Mert Çağlar Sezgin
 
-[Mockups for our project can be found here.](https://github.com/bounswe/bounswe2018group2/wiki/Web-Mockups)
+Owing to Mert Caglar is a software developer who works remotely in a company, he devotes his spare time to himself. One day, after the work, he is sitting in a cafeteria with his friends and they are asking him why he does not make use of his spare time well and suggest him to work as a freelancer at Pickmeup. He likes this idea and he is logging in to this site from his phone right away.
 
-[We also have mockups for mobile devices!](https://github.com/bounswe/bounswe2018group2/wiki/Mobile-mockups)
+* **Landing Page of the App**
+1. He creates a new account as a freelancer on landing page and logs in.
+
+![](https://raw.githubusercontent.com/bounswe/bounswe2018group2/master/images/mobile_scenario/Mobile1.2%20Landing%20Page.png)
+
+* **Home Page**
+2. He starts surfing on homepage to explore the website and searches latest jobs. 
+
+![](https://raw.githubusercontent.com/bounswe/bounswe2018group2/master/images/mobile_scenario/Mobile2.2%20Home%20Page.png)
+
+* **Job Search**
+
+3. To search a job for himself, he adds new tags that identifies himself such as Software and Java. Then he determines the price range for the job. 
+
+![](https://raw.githubusercontent.com/bounswe/bounswe2018group2/master/images/mobile_scenario/Mobile%20Search.png)
+
+* **Job Detail Page**
+4. As a result of his search, he finds a job that Linkedin sees the software engineer to expand their features. He decides to visit client page to see job details because Linkedin is a super trusted client with 4.8 points. He thinks that it will be a good experience for his future.
+
+![](https://raw.githubusercontent.com/bounswe/bounswe2018group2/master/images/mobile_scenario/Mobile%20Job%20Detail.png)
+
+* **Job Detail Page Scroll**
+5. After reviewing the job details, he bids for the job to try his chance!
+
+![](https://raw.githubusercontent.com/bounswe/bounswe2018group2/master/images/mobile_scenario/Mobile%20Job%20Detail%202.png)
+
+## Web Mockups
+### Scenario 2 : İlber Tatlıcıoğlu
+As well as being a good business man, İlber is a very artistic gentleman at the same time. Together with his wife, they decide to buy tables for their newly purchased houses and to design their houses. He wants to paint and hang himself in his home, but his wife wants to get more professional tables. So when surfing to get a table on the internet they meet with Pickmeup site. They decide to register on the site to find a reliable artist.
+
+* **Landing Page**
+1. Before registering on the site he looks at the projects and gets information about the website. Then he registers by creating a new username and password.
+
+![](https://raw.githubusercontent.com/bounswe/bounswe2018group2/master/images/web_scenario1/Landing%20Page.png)
+
+* **Sign Up Page**
+2. On the sign up page, he enters his address, username, email and birth date information to give details about him and marks the client option.
+
+![](https://raw.githubusercontent.com/bounswe/bounswe2018group2/master/images/web_scenario1/1%20Sign%20up.png)
+
+* **Profile Page**
+3. He enters his profile page and briefly defines himself. Then he clicks on the start project button on the left side bar to find the artist he is looking for.
+
+![](https://raw.githubusercontent.com/bounswe/bounswe2018group2/master/images/web_scenario1/1%20Profile%20Page.png)
+
+* **Project Page**
+4. He gives detailed information related to the painting. He sets the price and writes the relevant tags so that the artist can find it when they search. Finally he sets the due date and adds payment information.
+![](https://raw.githubusercontent.com/bounswe/bounswe2018group2/master/images/web_scenario1/Copy%20of%201%20Project%20Details.png)
+
+* **Submit Page**
+
+5. He submits the project and starts to wait the artists.
+
+![](https://raw.githubusercontent.com/bounswe/bounswe2018group2/master/images/web_scenario1/1%20submit%20page.png)
+
+
+### Scenario 3 : Éléonore Deren Yıldız
+
+Éléonore Deren dreams of traveling around the world with her boyfriend while sitting in the sea at the end of the course one day at Galatasaray University. When the school is over, she thinks she should save money enough to be able to travel the world. When thinking about how to make money, it comes to mind translating job because she knows many languages. She feels fortunate to work  on Netflix before and she feels confident about it. Then she decides to start as a freelancer at Pickmeup.
+
+
+* **Landing Page**
+1. Before registering on the site she looks at the projects and gets information about the website. Then she registers by creating a new username and password.
+
+![](https://raw.githubusercontent.com/bounswe/bounswe2018group2/master/images/web_scenario2/Landing%20Page.png)
+
+* **Sign Up**
+2. On the sign up page, she enters her address, username, email and birth date information to give details about her and marks the freelancer option.
+
+![](https://raw.githubusercontent.com/bounswe/bounswe2018group2/master/images/web_scenario2/Sign%20Up.png)
+
+* **Profile Page**
+3. She enters her profile page and briefly defines herself. Then she adds preferences and her prior job experiences.
+
+![](https://raw.githubusercontent.com/bounswe/bounswe2018group2/master/images/web_scenario2/Profile%20Page.png)
+
+* **Main Page for Freelancers**
+4. She is surfing on main page to find relevant jobs for her and evaluating the jobs according to ratings. 
+
+![](https://raw.githubusercontent.com/bounswe/bounswe2018group2/master/images/web_scenario2/Main%20Page.png)
+
+* **Advanced Search**
+5. She wants to search with more detailed information about job and uses advanced search option. She adds keywords about languages, time limit and price range. She gives 4 stars to minimum client rating and also adds relevant tags.
+
+![](https://raw.githubusercontent.com/bounswe/bounswe2018group2/master/images/web_scenario2/Page%201.png)
+
+* **Search Results**
+6. According to specifications that she determined on the advanced searched, she viewed search results.
+
+![](https://raw.githubusercontent.com/bounswe/bounswe2018group2/master/images/web_scenario2/Copy%20of%20Main%20Page.png)
+
+* **Job Description**
+
+7. She sees NetFlix in search results and wants to work there again. Then she cliks to read job description and bid for the job.
+
+![](https://raw.githubusercontent.com/bounswe/bounswe2018group2/master/images/web_scenario2/Job%20Details.png)
+
+***
 
 # Coding Work of the Team
 ## Tweety App
