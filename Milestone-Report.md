@@ -24,3 +24,4 @@
 | Nilsu Pamuk | Back-end | ? |
 | Şükrü Can Gültop | Front-end | ? |
 | Zeki Tel | Front-end | ? |
+| Everyone | Testing | Code pulling and reviewing |
