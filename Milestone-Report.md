@@ -24,10 +24,11 @@ We've created use cases, user stories and acceptance tests to see that our requi
 Evaluation of tools and managing the project. This is a lessons learned from the project development decisions made so far. Tools are for planning, IDE, frameworks, and everything. The management is the process used by the team, including how the tools are being effectively utilized. If there are some aspects that are not working out, what kind of changes are planned.
 
 __Tools__
-* NinjaMocks
+* NinjaMock
 * Draw.io
 * ProjectLibre
 * Discord
+  * Discord was used as a secondary source of communication, after WhatsApp. It has the ability to make calls to other people, alongside having voice channels for servers. These features were perfect for our planned weekly discussions, as not everyone had the capability to physically show up at our designated meeting places every week.
 * Github
 * Sublime Text
 
