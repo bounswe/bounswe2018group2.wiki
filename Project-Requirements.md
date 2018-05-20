@@ -102,10 +102,9 @@
 * 3.1.2. The system shall support the "Secure HyperText Transfer Protocol".
 * 3.1.3. The database that archives user passwords shall be hashed and encrypted.        
 * 3.1.4. Users shall be forced to have a complex password that is least 8 characters long.    
-* 3.1.5. The system shall have 3D-Secure Payment for payment processes.    
-* 3.1.6. The system shall have a CAPTCHA mechanism to be protected against DDOS attacks.    
-* 3.1.7. The system backups shall be stored in different places.
-* 3.1.8. The product shall notify customers of changes to its information policy. 
+* 3.1.5. The system shall have 3D-Secure Payment for payment processes.       
+* 3.1.6. The system backups shall be stored in different places.
+* 3.1.7. The product shall notify customers of changes to its information policy. 
 
 #### 3.2. Reliability
    
@@ -133,7 +132,6 @@
 #### 3.6 Annotation
 
 * 3.6.1. The W3C Web Annotation Data Model shall be used to annotate items.
-* 3.6.2 The annotations shall be tested by test team to ensure that they work correctly.
 
 #### 3.7. Flexibility
 
