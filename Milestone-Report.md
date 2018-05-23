@@ -126,7 +126,7 @@ We all contributed on one project that accomplishes one main goal which was gett
 | Huriye Özdemir | Front-end | Designed and visualized with HTML and CSS |
 | Nilsu Pamuk | Back-end | ? |
 | Şükrü Can Gültop | Front-end | ? |
-| Zeki Tel | Front-end | ? |
+| Zeki Tel | Front-end | Designed and visualized with HTML and CSS |
 | Everyone | Testing | Code pulling and reviewing |
 
 ## Software development infrastructure: Your API assignment (from development to deployment).
