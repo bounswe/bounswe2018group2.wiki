@@ -148,6 +148,7 @@ __Tools__
   * Discord was used as a secondary source of communication, after WhatsApp. It has the ability to make calls to other people, alongside having voice channels for servers. These features were perfect for our planned weekly discussions, as not everyone had the capability to physically show up at our designated meeting places every week.
 * Github
 * Sublime Text
+  * Sublime Text editor was one of the tools we use for coding when developing API. It is very useful text editor with some functionalities and indispensable tool for a programmer, because it provides all the tools you need to build a program. That's why most of us preference was to use it.
 
 __Management__
 * Issues
