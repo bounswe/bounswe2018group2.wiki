@@ -142,6 +142,7 @@ __Tools__
 * NinjaMock
 * Draw.io
 * ProjectLibre
+  * ProjectLibre was the main tool we've used for project planning. We were a bit prejudiced about it since it was an old software and its' UI was like 90s websites. However, it turned out to be a great tool for project planning that helps you control all aspects of the project such as milestones, developers, managers, tasks...
 * Discord
   * Discord was used as a secondary source of communication, after WhatsApp. It has the ability to make calls to other people, alongside having voice channels for servers. These features were perfect for our planned weekly discussions, as not everyone had the capability to physically show up at our designated meeting places every week.
 * Github
