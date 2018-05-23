@@ -118,7 +118,7 @@ We all contributed on one project that accomplishes one main goal which was gett
 
 | Member | Work Field | Work Accomplished |
 | ------ | ---------- | ----------------- |
-| Ali Torğutalp  | Back-end | ? |
+| Ali Torğutalp  | Back-end | Set up back-end structure and tweepy configurations. Added code for retrieving hashtags |
 | Bartu İnce     | Back-end | Added helper functions for keyword searching and tweet retrieval |
 | Ergün Erdoğmuş | Both | Handled the data retrieving and action handling logic in frontend, deployed the backend to Amazon EC2 (lost 2$ 😢) |
 | Fatih Mehmet Kiriş | Front-end | ? |
