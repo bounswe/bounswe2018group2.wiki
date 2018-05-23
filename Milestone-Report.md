@@ -123,7 +123,7 @@ We all contributed on one project that accomplishes one main goal which was gett
 | Ergün Erdoğmuş | Both | Handled the data retrieving and action handling logic in frontend, deployed the backend to Amazon EC2 (lost 2$ 😢) |
 | Fatih Mehmet Kiriş | Front-end | ? |
 | Harun Eren | Front-end | ? |
-| Huriye Özdemir | Front-end | ? |
+| Huriye Özdemir | Front-end | Designed and visualized with HTML and CSS |
 | Nilsu Pamuk | Back-end | ? |
 | Şükrü Can Gültop | Front-end | ? |
 | Zeki Tel | Front-end | ? |
