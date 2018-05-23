@@ -141,6 +141,7 @@ Evaluation of tools and managing the project. This is a lessons learned from the
 __Tools__
 * NinjaMock
 * Draw.io
+  * Draw.io was used for Class & Sequence Diagrams. It is quite useful web application to draw diagrams. It has handy elements for different concepts such as UML diagrams. Also users can synchronize the work done with their cloud accounts.
 * ProjectLibre
   * ProjectLibre was the main tool we've used for project planning. We were a bit prejudiced about it since it was an old software and its' UI was like 90s websites. However, it turned out to be a great tool for project planning that helps you control all aspects of the project such as milestones, developers, managers, tasks...
 * Discord
