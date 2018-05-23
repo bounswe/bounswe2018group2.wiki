@@ -130,7 +130,11 @@ We all contributed on one project that accomplishes one main goal which was gett
 | Everyone | Testing | Code pulling and reviewing |
 
 ## Software development infrastructure: Your API assignment (from development to deployment).
+We've used Python for backend; and made use of [Flask](https://github.com/pallets/flask) micro framework for developing the Rest API and bootstrapped with a starter project. We had routes `/directmessage`, `/posttweet`, `/searchkey`, `/gettweets` and some of them were only experimentation purposes and not used in demo app.
 
+In frontend, we've used plain old javascript and css; so there wasn't any build process involved.
+
+For deploying things; we've used `nginx` as a proxy server that routes requests from `ip:80/api` to `:5000` which our Python server runs on. Frontend static files served as just files and there weren't any additional server running on top of them. We've handled `ip:80` requests with serving static files.
 ## Tools
 Evaluation of tools and managing the project. This is a lessons learned from the project development decisions made so far. Tools are for planning, IDE, frameworks, and everything. The management is the process used by the team, including how the tools are being effectively utilized. If there are some aspects that are not working out, what kind of changes are planned.
 
