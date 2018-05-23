@@ -124,7 +124,7 @@ We all contributed on one project that accomplishes one main goal which was gett
 | Fatih Mehmet Kiriş | Front-end | ? |
 | Harun Eren | Front-end | ? |
 | Huriye Özdemir | Front-end | Designed and visualized with HTML and CSS |
-| Nilsu Pamuk | Back-end | Added helper functions|
+| Nilsu Pamuk | Back-end | Added helper functions for posting tweets|
 | Şükrü Can Gültop | Front-end | Only pullling and testing the code and reviewing |
 | Zeki Tel | Front-end | Designed and visualized with HTML and CSS |
 | Everyone | Testing | Code pulling and reviewing |
@@ -147,7 +147,8 @@ __Tools__
   * ProjectLibre was the main tool we've used for project planning. We were a bit prejudiced about it since it was an old software and its' UI was like 90s websites. However, it turned out to be a great tool for project planning that helps you control all aspects of the project such as milestones, developers, managers, tasks...
 * Discord
   * Discord was used as a secondary source of communication, after WhatsApp. It has the ability to make calls to other people, alongside having voice channels for servers. These features were perfect for our planned weekly discussions, as not everyone had the capability to physically show up at our designated meeting places every week.
-* Github
+* GitHub
+  * Eventhough GitHub was mandatory to use, we liked it very much. That every documentation is reachable and editable by everyone made teamwork very easy. When we were working on our practice app, being able to pull the code, and merge with the original code after we wrote our part very easyly saved us a lot of trouble.
 * Sublime Text
   * Sublime Text editor was one of the tools we use for coding when developing API. It is very useful text editor with some functionalities and indispensable tool for a programmer, because it provides all the tools you need to build a program. That's why most of us preference was to use it.
 
