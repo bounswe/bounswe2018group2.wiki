@@ -124,7 +124,7 @@ We all contributed on one project that accomplishes one main goal which was gett
 | Fatih Mehmet Kiriş | Front-end | ? |
 | Harun Eren | Front-end | ? |
 | Huriye Özdemir | Front-end | Designed and visualized with HTML and CSS |
-| Nilsu Pamuk | Back-end | ? |
+| Nilsu Pamuk | Back-end | Added helper functions|
 | Şükrü Can Gültop | Front-end | Only pullling and testing the code and reviewing |
 | Zeki Tel | Front-end | Designed and visualized with HTML and CSS |
 | Everyone | Testing | Code pulling and reviewing |
