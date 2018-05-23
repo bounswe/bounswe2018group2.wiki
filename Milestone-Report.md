@@ -84,6 +84,35 @@ We've created use cases, user stories and acceptance tests to see that our requi
 **6.4. Security testing**
 ## Evaluation of the status of deliverables and its impact on plan
 
+The deliverables which are done includes requirements, project plan, user stories, mock-ups, API, class and sequence diagrams. We think those are satisfactory before starting implementation of the project. Acceptance tests are still in progress because there is not a tangible project to really test it. And there are some delivirables, which are not yet started due to that we did not start to produce the actual project, like implementation deliverables and detailed tests.
+
+**1. Requirements(Done)**
+   - The requirements were subject to change throughout the semester and it will be in the next semesters. However, They are pretty accurate now thanks to client feed-backs and several revisions so we can count requirements  as done. The requirements are like anchor to our projects so if they were not completed, we could not continue to our project related 
+
+**2. Project Plan(Done)**
+   - Project plan should grow as we continue the project. We endeavored to keep the project plan up to date. The project plan includes our finished and future tasks. The current version is up to date and therefore done.
+
+**3. User Stories(Done)**
+   - The user stories are prepared according to possible users and target market. We designed the platform to satisfy user expectations. We believe user stories are ready and finished.
+
+**4. Mock-ups (Done)**
+   - We prepared mock-ups for web and mobile mock-ups. We can use those mock-ups while designing and implementing actual platform. We prepared several pages which will be most useful. With those pages, mock-ups are done according to plan, and they will be useful in future implementations. 
+
+**5. Class and Sequence Diagrams(Done)**
+   - High level design diagrams are done for our future implementation. Class diagrams would be used as reference while coding and sequence diagrams are work flow of the program. With their being ready, we can have general idea of how program will work. 
+
+**6. Acceptance Testing(In progress)**
+   - We design acceptance tests to use later. the tests are actually  are ready to use but there is no program to run with those conditions. When we start to implementation we can test those tests.
+    
+**7. API Implementation(Done)**
+   - We tried to write a useful program which uses twitter API. It is done but we did not decide whether we will use it for our actual project or if we will use how can we use.  
+
+**8. Implementation(Future)**
+   - We have not started implementation yet. But we make some classifications to share jobs. We will need detailed planing to implement the platform in the next semester.
+    
+**9. Testings(Future)**
+   - During and after implementations and changes we will need many tests, so we plan to design some tests for those purposes.
+
 ## A summary of coding work done by each team member (In tabular format)
 
 ## Software development infrastructure: Your API assignment (from development to deployment).
