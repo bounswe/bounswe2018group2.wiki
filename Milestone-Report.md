@@ -392,7 +392,7 @@ As well as being a good business man, İlber is a very artistic gentleman at the
 | ------ | ---------- | ----------------- |
 | Ali Torğutalp  | Back-end | ? |
 | Bartu İnce     | Back-end | ? |
-| Ergün Erdoğmuş | Both | ? |
+| Ergün Erdoğmuş | Both | Handled the data retrieving and action handling logic in frontend, deployed the backend to Amazon EC2 (lost 2$ 😢) |
 | Fatih Mehmet Kiriş | Front-end | ? |
 | Harun Eren | Front-end | ? |
 | Huriye Özdemir | Front-end | ? |
