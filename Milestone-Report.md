@@ -151,6 +151,7 @@ __Tools__
 
 __Management__
 * Issues
+  * Issues and their labels are one of key helpers in a group project. They provide group members to keep up with the work. They have significant role especially when it comes to coding parts. We set our issues-labeling style a bit late because meetings were sufficient to organize the work. Self-assigned issues have also been useful to share the work and self-motivation.
 * Pull Request
 * Meetings
 * Online communication
