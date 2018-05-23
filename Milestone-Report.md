@@ -125,7 +125,7 @@ We all contributed on one project that accomplishes one main goal which was gett
 | Harun Eren | Front-end | ? |
 | Huriye Özdemir | Front-end | Designed and visualized with HTML and CSS |
 | Nilsu Pamuk | Back-end | ? |
-| Şükrü Can Gültop | Front-end | ? |
+| Şükrü Can Gültop | Front-end | Only pullling and testing the code and reviewing |
 | Zeki Tel | Front-end | Designed and visualized with HTML and CSS |
 | Everyone | Testing | Code pulling and reviewing |
 
@@ -140,6 +140,7 @@ Evaluation of tools and managing the project. This is a lessons learned from the
 
 __Tools__
 * NinjaMock
+  * NinjaMock was used for mockups by the all team members. It is easy and useful tool to handle mockups. It has different features for different devices. Therefore, mobile and web mockups easily taken care of. The only drawback of the NinjaMock is slow instant update. 
 * Draw.io
   * Draw.io was used for Class & Sequence Diagrams. It is quite useful web application to draw diagrams. It has handy elements for different concepts such as UML diagrams. Also users can synchronize the work done with their cloud accounts.
 * ProjectLibre
