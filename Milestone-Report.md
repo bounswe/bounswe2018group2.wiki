@@ -13,7 +13,7 @@ We've created use cases, user stories and acceptance tests to see that our requi
 * Mockups will be created before each UI design. 
 
 ### List and status of deliverables
-## 1. Initial Requirements and Project Planning
+#### 1. Initial Requirements and Project Planning
 
   **1.1. Requirements (DONE)**
 
@@ -27,7 +27,7 @@ We've created use cases, user stories and acceptance tests to see that our requi
   * By preparing the project plan, We determine the outline of the plan firstly. Then, we used the Project Libre to create 
   a High Level Project Plan. The plan includes our tasks on Cmpe 352 Course and some future planning about Cmpe 451.
 
-### 2. UI Design
+#### 2. UI Design
 
 **2.1. User Stories(DONE)**
 
@@ -41,7 +41,7 @@ We've created use cases, user stories and acceptance tests to see that our requi
 
 - Mobile mockups are prepared in a similar way with the web mockups. We redesigned and converted  the above mentioned pages in the web mockups. Finally, we completed our mobile mockups.
 
-### 3. High Level Design of the System
+#### 3. High Level Design of the System
 
 **3.1. Class Diagram (DONE)**
 
@@ -55,11 +55,11 @@ We've created use cases, user stories and acceptance tests to see that our requi
 
 - We design the acceptance test according to  Sequence diagrams. We prepared an acceptance test for each sequence diagram. However, we have not used on the project yet. We can count it in progress.
 
-### 4. API Implementation (DONE)
+#### 4. API Implementation (DONE)
 
 - We implemented an API which is about haunting 5 most currently popular tweets with a given topic and sharing it at your account. We used Python ,Flask Framework and Twitter API. The API source code is attached to our Github repo.
 
-### 5. Implementation (FUTURE)
+#### 5. Implementation (FUTURE)
 
 - We have not started the implementation of the project. However, we separate it as follows and we will finish in the next semester.
 
@@ -71,7 +71,7 @@ We've created use cases, user stories and acceptance tests to see that our requi
 
 **5.4. Web**
 
-### 6. Testing (FUTURE)
+#### 6. Testing (FUTURE)
 
 - After the implementation has been finished, we will begin testing in following tests
 
@@ -82,7 +82,7 @@ We've created use cases, user stories and acceptance tests to see that our requi
 **6.3. Smoke testing**
 
 **6.4. Security testing**
-## Evaluation of the status of deliverables and its impact on plan
+### Evaluation of the status of deliverables and its impact on plan
 
 The deliverables which are done includes requirements, project plan, user stories, mock-ups, API, class and sequence diagrams. We think those are satisfactory before starting implementation of the project. Acceptance tests are still in progress because there is not a tangible project to really test it. And there are some delivirables, which are not yet started due to that we did not start to produce the actual project, like implementation deliverables and detailed tests.
 
@@ -114,6 +114,20 @@ The deliverables which are done includes requirements, project plan, user storie
    - During and after implementations and changes we will need many tests, so we plan to design some tests for those purposes.
 
 ## A summary of coding work done by each team member (In tabular format)
+We all contributed on one project that accomplishes one main goal which was getting popular tweets for some searches and publishing some of them in our own account (http://twitter.com/boun2018group2)
+
+| Member | Work Field | Work Accomplished |
+| ------ | ---------- | ----------------- |
+| Ali Torğutalp  | Back-end | ? |
+| Bartu İnce     | Back-end | ? |
+| Ergün Erdoğmuş | Both | Handled the data retrieving and action handling logic in frontend, deployed the backend to Amazon EC2 (lost 2$ 😢) |
+| Fatih Mehmet Kiriş | Front-end | ? |
+| Harun Eren | Front-end | ? |
+| Huriye Özdemir | Front-end | ? |
+| Nilsu Pamuk | Back-end | ? |
+| Şükrü Can Gültop | Front-end | ? |
+| Zeki Tel | Front-end | ? |
+| Everyone | Testing | Code pulling and reviewing |
 
 ## Software development infrastructure: Your API assignment (from development to deployment).
 
@@ -384,19 +398,3 @@ As well as being a good business man, İlber is a very artistic gentleman at the
 ![](https://raw.githubusercontent.com/bounswe/bounswe2018group2/master/images/web_scenario2/Job%20Details.png)
 
 ***
-
-# Coding Work of the Team
-## Tweety App
-
-| Member | Work Field | Work Accomplished |
-| ------ | ---------- | ----------------- |
-| Ali Torğutalp  | Back-end | ? |
-| Bartu İnce     | Back-end | ? |
-| Ergün Erdoğmuş | Both | Handled the data retrieving and action handling logic in frontend, deployed the backend to Amazon EC2 (lost 2$ 😢) |
-| Fatih Mehmet Kiriş | Front-end | ? |
-| Harun Eren | Front-end | ? |
-| Huriye Özdemir | Front-end | ? |
-| Nilsu Pamuk | Back-end | ? |
-| Şükrü Can Gültop | Front-end | ? |
-| Zeki Tel | Front-end | ? |
-| Everyone | Testing | Code pulling and reviewing |
