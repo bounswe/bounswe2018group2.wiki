@@ -6,4 +6,4 @@
 
 * E-mail : zeki.tel34@gmail.com / zeki.tel @boun.edu.tr
 * [Linkedin](https://www.linkedin.com/in/zeki-tel-bb4325b7/)
-* [Facebook](https://www.facebook.com/sfsdfasf)
+* [Facebook](https://www.facebook.com/zekitel34)
