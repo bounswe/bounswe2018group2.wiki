@@ -33,6 +33,6 @@
 ## Assignments
 | Assignment  | Assignee |  Deadline |
 | ------------- | ------------- | -------------|
-| Update communication plan | Nilsu | 7th October |
-| Create a detailed people - tech page | Ergun | 7th October |
-| Set a date for design meeting | Huriye | 7th October |
+| Update communication plan [#104](https://github.com/bounswe/bounswe2018group2/issues/104) | Nilsu | 7th October |
+| Create a detailed people - tech page [#103](https://github.com/bounswe/bounswe2018group2/issues/103) | Ergun | 7th October |
+| Set a date for design meeting [#105](https://github.com/bounswe/bounswe2018group2/issues/105) | Huriye | 7th October |
