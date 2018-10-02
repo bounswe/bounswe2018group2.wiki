@@ -7,6 +7,7 @@
 * Computer Engineering Lounge @16.00, 02.10.2018 
 
 ## Agenda items
+* Greetings
 * Discuss new communication plan in detail
 * Add people - tech assignments to wiki
 * Go over requirements, use cases; add annotation requirements
