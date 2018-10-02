@@ -8,6 +8,7 @@
 
 ## Agenda items
 * Greetings
+* Decide the name
 * Discuss new communication plan in detail
 * Add people - tech assignments to wiki
 * Go over requirements, use cases; add annotation requirements
