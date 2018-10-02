@@ -6,7 +6,7 @@ As a freelancer, Deren Yıldız annotates her name of company on job experience 
 * Job description
 * Projects 
 
-# Scenerio 2
+# Scenario 2
 
 As a freelancer, Deren Yıldız annotates "anime" on job description of translation field.
 
@@ -14,6 +14,6 @@ As a freelancer, Deren Yıldız annotates "anime" on job description of translat
 * Description
 * Wikipedia link
 
-# Scenerio 3 
+# Scenario 3 
 
  
