@@ -67,6 +67,7 @@
      * 1.2.2.1.8. Clients shall be able to make a payment, using the site as a middleman.
  * 1.2.3. All Users
    * 1.2.3.1. Users shall be able to flag inappropriate use of the site and breaching the code of conduct.
+   * 1.2.3.2. Upon logging in, users shall be redirected to their main page, showing their currently active jobs, followed by jobs that are recommended to them.
 
 ### 2. System Requirements
 #### 2.1. Recommendation Mechanism
