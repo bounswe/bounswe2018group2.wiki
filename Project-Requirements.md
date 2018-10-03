@@ -43,9 +43,11 @@
      * 1.2.1.2.4. Freelancers shall be able to accept a job until specified amount of time determined by client while approving the freelancer.
      * 1.2.1.2.5. Freelancers shall be able to drop(sign off) a project.
      * 1.2.1.2.6. Freelancers shall be able to update their profile page and password.
-     * 1.2.1.2.7. Freelancers shall be able to update their skills and interests.
-     * 1.2.1.2.8. Freelancers shall be able to search for clients that have posted jobs including or outside of their skill set.
-     * 1.2.1.2.9. Freelancers shall be able to receive their payment after they have completed their job.
+     * 1.2.1.2.7. Freelancers' profile page shall contain skills, experience, bio, description, jobs taken on this site, rating, reviews and photo.
+     * 1.2.1.2.8. Freelancers shall be able to annotate the texts inside their skills, experience, bio and description fields.
+     * 1.2.1.2.9. Freelancers shall be able to update their skills and interests.
+     * 1.2.1.2.10. Freelancers shall be able to search for clients that have posted jobs including or outside of their skill set.
+     * 1.2.1.2.11. Freelancers shall be able to receive their payment after they have completed their job.
      
 
    * 1.2.1.2. Communication
