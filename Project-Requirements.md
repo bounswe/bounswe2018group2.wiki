@@ -57,13 +57,14 @@
  
  * 1.2.2. Clients  
    * 1.2.2.1. Jobs 
-     * 1.2.2.1.1. Clients shall be able to search projects and users if they are looking for something specific.
-     * 1.2.2.1.2. Clients shall be able to select if their job is visible to other clients.
-     * 1.2.2.1.3. Clients shall be able to cancel a job when there are no freelancers that have taken the job.
-     * 1.2.2.1.4. Clients shall be able to object to a project while it's currently being done by a freelancer.
-     * 1.2.2.1.5. Clients shall be able to edit a project until bidding period is over.
-     * 1.2.2.1.6. Clients shall be able to choose a freelancer based on their bid for a project.
-     * 1.2.2.1.7. Clients shall be able to make a payment, using the site as a middleman.
+     * 1.2.2.1.1. Clients shall be able to create a project for freelancers to bid on, and add properties to it such as title, description, payment amount, due date and other miscellaneous factors.
+     * 1.2.2.1.2. Clients shall be able to search projects and users if they are looking for something specific.
+     * 1.2.2.1.3. Clients shall be able to select if their job is visible to other clients.
+     * 1.2.2.1.4. Clients shall be able to cancel a job when there are no freelancers that have taken the job.
+     * 1.2.2.1.5. Clients shall be able to object to a project while it's currently being done by a freelancer.
+     * 1.2.2.1.6. Clients shall be able to edit a project until bidding period is over.
+     * 1.2.2.1.7. Clients shall be able to choose a freelancer based on their bid for a project.
+     * 1.2.2.1.8. Clients shall be able to make a payment, using the site as a middleman.
  * 1.2.3. All Users
    * 1.2.3.1. Users shall be able to flag inappropriate use of the site and breaching the code of conduct.
 
