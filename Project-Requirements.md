@@ -44,6 +44,8 @@
      * 1.2.1.2.5. Freelancers shall be able to drop(sign off) a project.
      * 1.2.1.2.6. Freelancers shall be able to update their profile page and password.
      * 1.2.1.2.7. Freelancers shall be able to update their skills and interests.
+     * 1.2.1.2.8. Freelancers shall be able to search for clients that have posted jobs including or outside of their skill set.
+     * 1.2.1.2.9. Freelancers shall be able to receive their payment after they have completed their job.
      
 
    * 1.2.1.2. Communication
@@ -55,12 +57,13 @@
  
  * 1.2.2. Clients  
    * 1.2.2.1. Jobs 
-     * 1.2.2.1.1. Clients shall be able to search project and users if they are looking for something specific.
+     * 1.2.2.1.1. Clients shall be able to search projects and users if they are looking for something specific.
      * 1.2.2.1.2. Clients shall be able to select if their job is visible to other clients.
      * 1.2.2.1.3. Clients shall be able to cancel a job when there are no freelancers that have taken the job.
      * 1.2.2.1.4. Clients shall be able to object to a project while it's currently being done by a freelancer.
      * 1.2.2.1.5. Clients shall be able to edit a project until bidding period is over.
      * 1.2.2.1.6. Clients shall be able to choose a freelancer based on their bid for a project.
+     * 1.2.2.1.7. Clients shall be able to make a payment, using the site as a middleman.
  * 1.2.3. All Users
    * 1.2.3.1. Users shall be able to flag inappropriate use of the site and breaching the code of conduct.
 
