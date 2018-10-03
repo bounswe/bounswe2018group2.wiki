@@ -36,6 +36,7 @@ We also have Client Meetings, where we discuss what is and is not acceptable for
 
 ## Our team members:
 * [Ali Torğutalp](https://github.com/bounswe/bounswe2018group2/wiki/aliturgutalp)
+* [Ahmet Ozan Tatlısu](https://github.com/bounswe/bounswe2018group2/wiki/Ahmet-Ozan-Tatl%C4%B1su)
 * [Bartu İnce](https://github.com/bounswe/bounswe2018group2/wiki/Bartu-%C4%B0nce)
 * [Ergün Erdoğmuş](https://github.com/bounswe/bounswe2018group2/wiki/Erg%C3%BCn-Erdo%C4%9Fmu%C5%9F)
 * [Fatih Mehmet Kiriş](https://github.com/bounswe/bounswe2018group2/wiki/Fatih-Mehmet-Kiri%C5%9F)
