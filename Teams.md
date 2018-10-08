@@ -1,4 +1,3 @@
-## Teams
 ### Web
 * [Ergün Erdoğmuş](https://github.com/bounswe/bounswe2018group2/wiki/Erg%C3%BCn-Erdo%C4%9Fmu%C5%9F)
 * [Huriye Özdemir](https://github.com/bounswe/bounswe2018group2/wiki/huriozdmr)
