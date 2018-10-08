@@ -12,6 +12,7 @@
 ## Agenda items
 * Decide on where to deploy the API.
 * Decide on a free UI kit to use both on Android and web platforms.
+* Designate the next meetings notetaker
 *
 
 ## Meeting Notes
