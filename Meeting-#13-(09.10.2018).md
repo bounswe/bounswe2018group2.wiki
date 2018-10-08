@@ -1,0 +1,26 @@
+## Meeting Overview
+
+### Attendees
+* 
+*
+* 
+
+
+### Time and Location
+* Computer Engineering Lounge @16.00, 09.10.2018 
+
+## Agenda items
+* Decide on where to deploy the API.
+* Decide on a free UI kit to use both on Android and web platforms.
+*
+
+## Meeting Notes
+1)
+
+2)
+
+## Assignments
+| Assignee  | Assignment |  Deadline |
+| ------------- | ------------- | -------------|
+| - | - | DD/MM/YYYY; HH:MM |
+| - | - | - |
