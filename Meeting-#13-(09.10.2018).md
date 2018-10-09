@@ -1,9 +1,14 @@
 ## Meeting Overview
 
 ### Attendees
-* 
-*
-* 
+* Ali Torğutalp
+* Bartu İnce
+* Ergün Erdoğmuş
+* Huriye Özdemir
+* Nilsu Pamuk
+* Şükrü Can Gültop
+* Zeki Tel
+* Ahmet Ozan Tatlısu
 
 
 ### Time and Location
