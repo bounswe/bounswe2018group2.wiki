@@ -8,6 +8,8 @@
 
 ## Agenda items
 * Update project plan
+* Requirement revision
+* What will we do in demo?
 
 ## Meeting Notes
 ## Assignments
