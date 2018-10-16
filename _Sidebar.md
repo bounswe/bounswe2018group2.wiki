@@ -38,6 +38,7 @@ TEAM ALESTA ⚓️
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2018group2/wiki/Sequence-Diagrams)
 
 # Resources
+* [Git Flow Cheatsheet](https://danielkummer.github.io/git-flow-cheatsheet/)
 * [Tweety](https://github.com/bounswe/bounswe2018group2/wiki/Practice-App) - Practice App
 * [Repository Research](https://github.com/bounswe/bounswe2018group2/wiki/Repo-Research-Page) - Research Cool Github Repos
 * [Contribution Guide](https://github.com/bounswe/bounswe2018group2/wiki/Contribution-Guide-(Draft))
