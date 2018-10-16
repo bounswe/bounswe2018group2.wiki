@@ -8,7 +8,7 @@
 * Nilsu Pamuk
 * //Şükrü Can Gültop
 * Zeki Tel
-* //Ahmet Ozan Tatlısu
+* Ahmet Ozan Tatlısu
 
 
 ### Time and Location
