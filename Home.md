@@ -2,13 +2,13 @@ Welcome to the bounswe2018group2 wiki!
 
 ## What We Aim To Do:
 
-Our goal is to create an platform in which clientele and freelancers can get together, communicate with each other and assign/accept work offers. We plan to have this enviroment support many different fields of work, in order to accomodate the needs of as many customers as possible. The project will be trustworthy and reliable, creating a wonderful medium that allows many unique jobs to be displayed with no risk. You can read a more detailed explanation of the project [here](https://github.com/bounswe/bounswe2018group2/wiki/Project-Description).
+Our goal is to create a platform in which clientele and freelancers can get together, communicate with each other and assign/accept work offers. We plan to have this environment support many different fields of work, in order to accommodate the needs of as many customers as possible. The project will be trustworthy and reliable, creating a wonderful medium that allows many unique jobs to be displayed with no risk. You can read a more detailed explanation of the project [here](https://github.com/bounswe/bounswe2018group2/wiki/Project-Description).
 
 ## Our Planning Phase:
 
 We keep track of what kind of requirements our project should have in order to accomplish what we aim to do. [These requirements](https://github.com/bounswe/bounswe2018group2/wiki/Project-Requirements) are consistently updated as we meet up, talk to our clients, and come up with new ideas. We also planned when to execute which part of the project. [Here](https://github.com/bounswe/bounswe2018group2/wiki/Project-Plan) is our project plan. 
 
-When we think of our project, we also consider what kind of [personas](https://github.com/bounswe/bounswe2018group2/wiki/User-Stories) will use our product, we construct possible use cases and design our [web mockups](https://github.com/bounswe/bounswe2018group2/wiki/Web-Mockups) and [mobile mockups](https://github.com/bounswe/bounswe2018group2/wiki/Mobile-mockups) accordingy. 
+When we think of our project, we also consider what kind of [personas](https://github.com/bounswe/bounswe2018group2/wiki/User-Stories) will use our product, we construct possible use cases and design our [web mockups](https://github.com/bounswe/bounswe2018group2/wiki/Web-Mockups) and [mobile mockups](https://github.com/bounswe/bounswe2018group2/wiki/Mobile-mockups) accordingly. 
 
 On the technical side of the design, we have started working on a solution model and created a [class diagram](https://github.com/bounswe/bounswe2018group2/wiki/Class-Diagram) and [sequence diagrams](https://github.com/bounswe/bounswe2018group2/wiki/Sequence-Diagrams).
 
