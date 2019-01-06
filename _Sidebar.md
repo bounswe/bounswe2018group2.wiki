@@ -38,6 +38,7 @@ TEAM ALESTA ⚓️
 * [Mobile Mockups](https://github.com/bounswe/bounswe2018group2/wiki/Mobile-mockups)
 * [Web Mockups](https://github.com/bounswe/bounswe2018group2/wiki/Web-Mockups)
 * [Use Cases](https://github.com/bounswe/bounswe2018group2/wiki/Use-Cases)
+* [User Test Cases](https://github.com/bounswe/bounswe2018group2/wiki/User-Test-Cases)
 * [Acceptance Testing](https://github.com/bounswe/bounswe2018group2/wiki/Acceptance-Testing)
 * [Class Diagram](https://github.com/bounswe/bounswe2018group2/wiki/Class-Diagram)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2018group2/wiki/Sequence-Diagrams)
