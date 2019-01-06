@@ -2,6 +2,7 @@ TEAM ALESTA ⚓️
 
 # STATUS REPORT
 * [Status Report](https://github.com/bounswe/bounswe2018group2/wiki/Milestone-Report)
+* [System Manual](https://github.com/bounswe/bounswe2018group2/wiki/System-Manual)
 
 # MILESTONE REPORT
 * [Milestone 1 Report](https://github.com/bounswe/bounswe2018group2/blob/develop/Project%20Plan/Group_2_Milestone_1_Report.pdf)
