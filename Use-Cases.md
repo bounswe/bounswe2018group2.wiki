@@ -74,75 +74,37 @@
 **Postconditions:**
    * The user will have bid on a job by a specific amount, qualifying them to be selected by the client.
 
-# Use Case \#5: Messaging a user
+# Use Case \#5: Job Updating
 
 **Actor(s):** Users
 
 **Preconditions:** The user must be logged in to the website.
 
-**Description:** Users are able to communicate with each other via instant messaging.
+**Description:** Users are able to update the job detail.
 
 **Steps:**
-   * User will either click on the "Send Message" button located in the profile of the desired recipent, or press the "Send Message" button located in the job description, if both sides partake in the same job.
-   * User will type the message they wish to deliver.
-   * User will send the message, which will be put into the recipent's inbox, where they can read it anytime. They will also be sent a notification.
+   * User will enter the job detail page.
+   * User will type the descriptive sentence and update the information they wish to correct or add.
+   * User will click the "Request" button.
 
 **Postconditions:**
-   * The user will have sent a message to the person they wish to communicate with.
+   * The user will update the information they wish to correct or add.
 
-# Use Case \#6: Reporting a user
+# Use Case \#6: Adding Annotation
 
-**Actor(s):** Users
+**Actor(s):** Clients
 
 **Preconditions:** The user must be logged in website.
 
-**Description:** Users are able to report other users for misdemeanor.
+**Description:** Users are able to add an annotation for any word on the job description page.
 
 **Steps:**
    * User will enter the website.
    * User will log in if they aren't logged in from a previous session already.
-   * User will click on the "Report User" button located on the other side's profile page.
-   * User will select a reason for the report (Or choose "Other") , along with a short explanation, which is obligatory to fill if "Other" was chosen.
-   * User will send the report which will be checked by the admins on the site.
+   * User will click on the job description they create.
+   * User will select a word to annotate. 
+   * User will write descriptive paragraph they want and click the "Add Annotation" button
 
 **Postconditions:**
-   * The user will have reported someone who has broken the rules of the site.
+   * The user will add an annotation for any word on the job description page.
 
-# Use Case \#7: Rating a user
-
-**Actor(s):** Users
-
-**Preconditions:** The user must have finished a job transaction.
-
-**Description:** Users are able to rate the other side after a job is finished.
-
-**Steps:**
-   * User will enter the website.
-   * User will log in if they aren't logged in from a previous session already.
-   * User will click on the job that was recently completed.
-   * User will give a rating for the other side, based on various factors.
-   * User will provide comments if they wish to do so.
-   * User will press the "Rate User" button.
-
-**Postconditions:**
-   * The user will have rated the person or company they have recently worked with.
-
-# Use Case \#8: Banning a user
-
-**Actor(s):** Admin Users
-
-**Preconditions:** The user must have admin privileges on the website. The account to delete has numerous reports under its name.
-
-**Description:** Admin users are able to remove misbehaving accounts from the website if necessary.
-
-**Steps:**
-   * User will enter the website.
-   * User will log in if they aren't logged in from a previous session already.
-   * User will either click on the Admin Panel to see which accounts have recently received valid reports, or directly enter the profile of the account they wish to delete.
-   * User will click on the profile of the account that was reported multiple times.
-   * User will press the "Edit Profile" button located in the account, visible only to the account owner and admins.
-   * User will press the "Delete Account" button.
-   * User will confirm their action after multiple confirmations.
-
-**Postconditions:**
-   * The admin user will have removed a user from the website.
